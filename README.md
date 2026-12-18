@@ -4,9 +4,9 @@
 
 ## 获取原始图片
 
-打开 [TrashNet 原始数据 v1](https://github.com/artichoke6611/TrashNet-Classification/releases/tag/trashnet-v1)，在 Assets 下下载 **dataset-resized.zip**。GitHub 自动提供的 Source code 压缩包仅包含项目文件。
+仓库已包含 [2,527 张 TrashNet 原始图片](02_数据/dataset-resized/)。首次克隆即可获取。已有仓库的成员请先保存自己的修改，再切换到 main 并执行 git pull --ff-only。
 
-下载后按[数据准备说明](02_数据/说明.md)核对并解压。原始图片尚未划分训练、验证和测试集合。正式实验请使用统一划分和对应的图片清单。
+查看[六类数量和使用说明](02_数据/说明.md)。正式训练和测试请使用统一划分的版本。
 
 | 目录 | 用途 |
 |---|---|

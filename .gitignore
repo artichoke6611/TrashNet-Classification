@@ -36,3 +36,6 @@ Thumbs.db
 /02_数据/清单/*
 !/02_数据/清单/*.txt
 !/02_数据/清单/*.csv
+
+# Track only the original JPGs explicitly added to Git. Keep new photos local.
+!/02_数据/TrashNet-LICENSE.txt

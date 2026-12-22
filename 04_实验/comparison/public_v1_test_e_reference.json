@@ -1,0 +1,316 @@
+{
+  "note": "E-side reference recomputation on public_v1 test; the official predictions.csv/summary.json remain C's deliverables.",
+  "manifest": "02_数据/清单/public_v1.txt",
+  "manifest_sha256": "b8b211c92bc473ac2791c3eb71bdc63ac13d882da0d07b45c16c8358ee0b89fe",
+  "device": "cpu",
+  "python": "3.12.14",
+  "torch": "2.14.0+cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "class_order": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "models": [
+    {
+      "model": "base",
+      "split": "test",
+      "dataset_version": "public_v1",
+      "correct": 266,
+      "total": 378,
+      "accuracy": 0.7037037037037037,
+      "macro_f1": 0.665739703200104,
+      "checkpoint": "04_实验\\base\\model.pt",
+      "checkpoint_sha256": "841d92afeacb4f7db4e94723a9c0417744e686628a5d3b8f6fcd5de2b32d926a",
+      "per_class": {
+        "cardboard": {
+          "precision": 0.7530864197530864,
+          "recall": 1.0,
+          "f1": 0.8591549295774648,
+          "support": 61
+        },
+        "glass": {
+          "precision": 0.5833333333333334,
+          "recall": 0.47297297297297297,
+          "f1": 0.5223880597014925,
+          "support": 74
+        },
+        "metal": {
+          "precision": 0.5774647887323944,
+          "recall": 0.6612903225806451,
+          "f1": 0.6165413533834586,
+          "support": 62
+        },
+        "paper": {
+          "precision": 0.8125,
+          "recall": 0.7303370786516854,
+          "f1": 0.7692307692307693,
+          "support": 89
+        },
+        "plastic": {
+          "precision": 0.76,
+          "recall": 0.7916666666666666,
+          "f1": 0.7755102040816326,
+          "support": 72
+        },
+        "trash": {
+          "precision": 0.6363636363636364,
+          "recall": 0.35,
+          "f1": 0.45161290322580644,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          61,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          35,
+          18,
+          5,
+          10,
+          3
+        ],
+        [
+          4,
+          12,
+          41,
+          2,
+          3,
+          0
+        ],
+        [
+          10,
+          3,
+          8,
+          65,
+          2,
+          1
+        ],
+        [
+          3,
+          6,
+          2,
+          4,
+          57,
+          0
+        ],
+        [
+          0,
+          4,
+          2,
+          4,
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "model": "deep",
+      "split": "test",
+      "dataset_version": "public_v1",
+      "correct": 282,
+      "total": 378,
+      "accuracy": 0.746031746031746,
+      "macro_f1": 0.7239955705568196,
+      "checkpoint": "04_实验\\deep\\model.pt",
+      "checkpoint_sha256": "e41654ec53def670e66d48bd3ffb091931179bf9fd592cfcdd1d46c0d0b07da2",
+      "per_class": {
+        "cardboard": {
+          "precision": 0.9016393442622951,
+          "recall": 0.9016393442622951,
+          "f1": 0.9016393442622951,
+          "support": 61
+        },
+        "glass": {
+          "precision": 0.7580645161290323,
+          "recall": 0.6351351351351351,
+          "f1": 0.6911764705882353,
+          "support": 74
+        },
+        "metal": {
+          "precision": 0.532608695652174,
+          "recall": 0.7903225806451613,
+          "f1": 0.6363636363636364,
+          "support": 62
+        },
+        "paper": {
+          "precision": 0.8441558441558441,
+          "recall": 0.7303370786516854,
+          "f1": 0.7831325301204819,
+          "support": 89
+        },
+        "plastic": {
+          "precision": 0.7808219178082192,
+          "recall": 0.7916666666666666,
+          "f1": 0.7862068965517242,
+          "support": 72
+        },
+        "trash": {
+          "precision": 0.6923076923076923,
+          "recall": 0.45,
+          "f1": 0.5454545454545454,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          55,
+          1,
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          47,
+          12,
+          3,
+          11,
+          1
+        ],
+        [
+          1,
+          5,
+          49,
+          3,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          18,
+          65,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          5,
+          6,
+          57,
+          0
+        ],
+        [
+          1,
+          5,
+          5,
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "model": "wide",
+      "split": "test",
+      "dataset_version": "public_v1",
+      "correct": 282,
+      "total": 378,
+      "accuracy": 0.746031746031746,
+      "macro_f1": 0.7270666527757216,
+      "checkpoint": "04_实验\\wide\\model.pt",
+      "checkpoint_sha256": "259a8ab0f12ee4e5dc7cd1bb96eeffd0fc1c09c8ab7317a5c4211af8f2a2d01e",
+      "per_class": {
+        "cardboard": {
+          "precision": 0.859375,
+          "recall": 0.9016393442622951,
+          "f1": 0.88,
+          "support": 61
+        },
+        "glass": {
+          "precision": 0.76,
+          "recall": 0.5135135135135135,
+          "f1": 0.6129032258064516,
+          "support": 74
+        },
+        "metal": {
+          "precision": 0.6349206349206349,
+          "recall": 0.6451612903225806,
+          "f1": 0.64,
+          "support": 62
+        },
+        "paper": {
+          "precision": 0.8041237113402062,
+          "recall": 0.8764044943820225,
+          "f1": 0.8387096774193549,
+          "support": 89
+        },
+        "plastic": {
+          "precision": 0.6781609195402298,
+          "recall": 0.8194444444444444,
+          "f1": 0.7421383647798742,
+          "support": 72
+        },
+        "trash": {
+          "precision": 0.7058823529411765,
+          "recall": 0.6,
+          "f1": 0.6486486486486487,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          55,
+          0,
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          38,
+          12,
+          7,
+          16,
+          1
+        ],
+        [
+          3,
+          7,
+          40,
+          5,
+          6,
+          1
+        ],
+        [
+          2,
+          1,
+          6,
+          78,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          6,
+          59,
+          2
+        ],
+        [
+          2,
+          3,
+          1,
+          1,
+          1,
+          12
+        ]
+      ]
+    }
+  ]
+}

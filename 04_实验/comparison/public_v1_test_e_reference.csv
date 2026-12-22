@@ -1,0 +1,4 @@
+model,split,dataset_version,correct,total,accuracy,macro_f1,checkpoint_sha256,checkpoint
+base,test,public_v1,266,378,0.7037037037037037,0.665739703200104,841d92afeacb4f7db4e94723a9c0417744e686628a5d3b8f6fcd5de2b32d926a,04_实验\base\model.pt
+deep,test,public_v1,282,378,0.746031746031746,0.7239955705568196,e41654ec53def670e66d48bd3ffb091931179bf9fd592cfcdd1d46c0d0b07da2,04_实验\deep\model.pt
+wide,test,public_v1,282,378,0.746031746031746,0.7270666527757216,259a8ab0f12ee4e5dc7cd1bb96eeffd0fc1c09c8ab7317a5c4211af8f2a2d01e,04_实验\wide\model.pt

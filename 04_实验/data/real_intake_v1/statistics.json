@@ -1,0 +1,184 @@
+{
+  "version": "real_intake_v1",
+  "status": "quarantined_intake_only_not_released",
+  "audit_date": "2026-12-22",
+  "scope": "候选收件与来源审计；不是正式数据版本，不包含 real_dev/real_test 或 full_v1 发布",
+  "archives": [
+    {
+      "name": "图片.zip",
+      "bytes": 2110293,
+      "sha256": "851d20f9d6b27b8b43599c66b88fa810d61ffe9753dae52bff3efa467af1df0e",
+      "jpg_entries": 24
+    },
+    {
+      "name": "图片96张(1).zip",
+      "bytes": 12654859,
+      "sha256": "c551b99421dbd17e662da37cf9821211d750b9ee1f1c42a0246aca1cc99abf7a",
+      "jpg_entries": 96
+    }
+  ],
+  "archive_relation": "96张包完整包含24张包的24张文件（同路径、同字节、同SHA-256）；24张不计第二次入箱。",
+  "format_checks": {
+    "candidate_files": 96,
+    "fully_decoded_jpeg_rgb": 96,
+    "unique_file_sha256": 96,
+    "unique_decoded_rgb_sha256": 96,
+    "exif_present": 0,
+    "nonempty_xmp_icc_or_embedded_thumbnail": 0,
+    "local_untagged_width_height": [
+      1280,
+      1706
+    ],
+    "source_extracted_from_zip_without_overwrite": true
+  },
+  "provenance": {
+    "taco_reference": {
+      "repository": "https://github.com/pedropro/TACO",
+      "git_commit": "70479ad9adc3da971a8ae75ac97eb1026910eec7",
+      "annotations_file": "data/annotations.json",
+      "annotations_sha256": "812c2e3f0d336b437f276597715de2abb08bb8a641599c45f593d233ec66457b",
+      "checked_on": "2026-12-22",
+      "official_asset_host": "https://img.tacodataset.org"
+    },
+    "taco_named_candidates": 88,
+    "confirmed_to_official_taco_images": 88,
+    "evidence_tiers": {
+      "exact_sha256_taco_thumbnail": 16,
+      "pixel_resampling_match_to_taco_thumbnail": 2,
+      "official_original_geometry_match": 70
+    },
+    "exact_thumbnail": "候选与官方 flickr_640_url 缩略图逐字节同SHA-256，同时与其官方原图像素高度一致。",
+    "pixel_resampling_thumbnail": "id 14/43：与官方缩略图尺寸相同但非逐字节同一；RGB绝对差均值约1.75/2.05（0–255），相关系数约0.9987/0.9990。仅凭这个指标不当作字节同一；结合文件名编号和官方原图/标注来源证据，排除计入实拍。",
+    "original_geometry": "其余70张：不是官方缩略图字节副本；将候选与官方原图缩放后做OpenCV SIFT局部特征与RANSAC几何一致性验证，70/70均获至少36个内点、内点率至少83.87%，估计旋转绝对值≤0.03°。它们为官方原图的缩放/截取版本证据支持，不计为成员手机原图。数值明细保留在私有工作目录。",
+    "official_annotation_scope": "官方标注为多标签检测类别，不等于本组六分类真值；88张均只作来源核验，标签不作正式使用。",
+    "image_rights": "官方元数据的license字段：74为空/None，14为CC；不把TACO仓库代码的MIT许可当成所有图片的统一许可。未将任何TACO图片复制进仓库、正式图片包或报告。"
+  },
+  "local_review": {
+    "untagged_local_candidates": 8,
+    "cameras_or_photographers_verified": 0,
+    "authorization_verified": 0,
+    "substantive_local_candidates_for_followup": 2,
+    "held_for_A": 6,
+    "not_yet_final_labels": [
+      "plastic/plastic_01.jpg",
+      "plastic/plastic_06.jpg"
+    ],
+    "note": "为初审风险分级，不是有效实拍认定；8张都未证实为成员手机原图，均不入正式集。"
+  },
+  "classes": {
+    "cardboard": {
+      "name_zh": "纸板",
+      "received_candidates": 16,
+      "excluded_external_public": 15,
+      "local_untagged": 1,
+      "hold_for_A": 1,
+      "substantive_local_candidates": 0,
+      "verified_group_originals": 0,
+      "verified_for_real_test": 0,
+      "verified_for_real_dev": 0,
+      "real_test_min_per_class": 10,
+      "confirmed_real_test_shortfall": 10,
+      "untagged_max_possible_shortfall_if_all_accepted": 9
+    },
+    "glass": {
+      "name_zh": "玻璃",
+      "received_candidates": 16,
+      "excluded_external_public": 16,
+      "local_untagged": 0,
+      "hold_for_A": 0,
+      "substantive_local_candidates": 0,
+      "verified_group_originals": 0,
+      "verified_for_real_test": 0,
+      "verified_for_real_dev": 0,
+      "real_test_min_per_class": 10,
+      "confirmed_real_test_shortfall": 10,
+      "untagged_max_possible_shortfall_if_all_accepted": 10
+    },
+    "metal": {
+      "name_zh": "金属",
+      "received_candidates": 16,
+      "excluded_external_public": 15,
+      "local_untagged": 1,
+      "hold_for_A": 1,
+      "substantive_local_candidates": 0,
+      "verified_group_originals": 0,
+      "verified_for_real_test": 0,
+      "verified_for_real_dev": 0,
+      "real_test_min_per_class": 10,
+      "confirmed_real_test_shortfall": 10,
+      "untagged_max_possible_shortfall_if_all_accepted": 9
+    },
+    "paper": {
+      "name_zh": "纸张",
+      "received_candidates": 16,
+      "excluded_external_public": 13,
+      "local_untagged": 3,
+      "hold_for_A": 3,
+      "substantive_local_candidates": 0,
+      "verified_group_originals": 0,
+      "verified_for_real_test": 0,
+      "verified_for_real_dev": 0,
+      "real_test_min_per_class": 10,
+      "confirmed_real_test_shortfall": 10,
+      "untagged_max_possible_shortfall_if_all_accepted": 7
+    },
+    "plastic": {
+      "name_zh": "塑料",
+      "received_candidates": 16,
+      "excluded_external_public": 13,
+      "local_untagged": 3,
+      "hold_for_A": 1,
+      "substantive_local_candidates": 2,
+      "verified_group_originals": 0,
+      "verified_for_real_test": 0,
+      "verified_for_real_dev": 0,
+      "real_test_min_per_class": 10,
+      "confirmed_real_test_shortfall": 10,
+      "untagged_max_possible_shortfall_if_all_accepted": 7
+    },
+    "trash": {
+      "name_zh": "其他垃圾",
+      "received_candidates": 16,
+      "excluded_external_public": 16,
+      "local_untagged": 0,
+      "hold_for_A": 0,
+      "substantive_local_candidates": 0,
+      "verified_group_originals": 0,
+      "verified_for_real_test": 0,
+      "verified_for_real_dev": 0,
+      "real_test_min_per_class": 10,
+      "confirmed_real_test_shortfall": 10,
+      "untagged_max_possible_shortfall_if_all_accepted": 10
+    }
+  },
+  "totals": {
+    "received_candidates": 96,
+    "excluded_external_public": 88,
+    "local_untagged": 8,
+    "hold_for_A": 6,
+    "substantive_local_candidates": 2,
+    "verified_group_originals": 0,
+    "verified_for_real_test": 0,
+    "verified_for_real_dev": 0,
+    "real_test_min_per_class": 60,
+    "confirmed_real_test_shortfall": 60,
+    "untagged_max_possible_shortfall_if_all_accepted": 52
+  },
+  "release": {
+    "public_v1_manifest_sha256": "b8b211c92bc473ac2791c3eb71bdc63ac13d882da0d07b45c16c8358ee0b89fe",
+    "public_v1_manifest_entries": 2521,
+    "public_v1_changed": false,
+    "formal_full_v1_published": false,
+    "real_dev_entries": 0,
+    "real_test_entries": 0,
+    "full_v1_manifest_exists": false,
+    "reason": "无经来源与标签核验的实拍图；每类0/10，未达到封存门槛。"
+  },
+  "ledger": {
+    "path": "02_数据/清单/real_intake_v1.csv",
+    "rows": 96,
+    "sha256": "7b9a9f9990ce55d2934469255cddf807b0eb33410c56c8874676e6d1d79f8457",
+    "counts_path": "02_数据/清单/real_intake_v1_counts.csv",
+    "counts_sha256": "2ab2daf45bcd34b569fac96cbcf4b86b537b350a52e7f0cc2560ee9168335292"
+  }
+}

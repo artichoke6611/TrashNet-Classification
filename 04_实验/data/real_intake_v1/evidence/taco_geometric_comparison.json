@@ -1,0 +1,1752 @@
+[
+  {
+    "id": 1,
+    "source_path": "cardboard/cardboard_TACO_1.jpg",
+    "mad_full_rgb": 16.588,
+    "kc": 1443,
+    "ko": 1678,
+    "scale_estimate": 1.421,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      -0.0,
+      50.8
+    ],
+    "mapped_candidate_bounds": [
+      -0.0,
+      50.8,
+      720.2,
+      960.0
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 955,
+    "inliers": 936
+  },
+  {
+    "id": 1165,
+    "source_path": "cardboard/cardboard_TACO_1165.jpg",
+    "mad_full_rgb": 33.868,
+    "kc": 122,
+    "ko": 122,
+    "scale_estimate": 0.974,
+    "rotation_deg": -0.02,
+    "translation_official_scaled": [
+      127.0,
+      17.7
+    ],
+    "mapped_candidate_bounds": [
+      127.0,
+      17.5,
+      750.3,
+      640.8
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 72,
+    "inliers": 67
+  },
+  {
+    "id": 1450,
+    "source_path": "cardboard/cardboard_TACO_1450.jpg",
+    "mad_full_rgb": 50.693,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 1.142,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      0.0,
+      35.2
+    ],
+    "mapped_candidate_bounds": [
+      0.0,
+      35.2,
+      730.6,
+      720.1
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 596,
+    "inliers": 594
+  },
+  {
+    "id": 204,
+    "source_path": "cardboard/cardboard_TACO_204.jpg",
+    "mad_full_rgb": 58.952,
+    "kc": 1192,
+    "ko": 1072,
+    "scale_estimate": 0.844,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      0.0,
+      316.7
+    ],
+    "mapped_candidate_bounds": [
+      0.0,
+      316.7,
+      437.9,
+      856.7
+    ],
+    "official_resized_wh": [
+      438,
+      960
+    ],
+    "good_matches": 548,
+    "inliers": 511
+  },
+  {
+    "id": 206,
+    "source_path": "cardboard/cardboard_TACO_206.jpg",
+    "mad_full_rgb": 45.853,
+    "kc": 334,
+    "ko": 396,
+    "scale_estimate": 0.905,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      -0.0,
+      198.4
+    ],
+    "mapped_candidate_bounds": [
+      -0.0,
+      198.4,
+      438.0,
+      777.6
+    ],
+    "official_resized_wh": [
+      438,
+      960
+    ],
+    "good_matches": 149,
+    "inliers": 138
+  },
+  {
+    "id": 49,
+    "source_path": "cardboard/cardboard_TACO_49.jpg",
+    "mad_full_rgb": 32.457,
+    "kc": 1069,
+    "ko": 1436,
+    "scale_estimate": 1.28,
+    "rotation_deg": 0.01,
+    "translation_official_scaled": [
+      0.1,
+      0.1
+    ],
+    "mapped_candidate_bounds": [
+      -0.1,
+      0.1,
+      711.8,
+      819.5
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 789,
+    "inliers": 730
+  },
+  {
+    "id": 692,
+    "source_path": "cardboard/cardboard_TACO_692.jpg",
+    "mad_full_rgb": 48.813,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.779,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      48.2,
+      174.1
+    ],
+    "mapped_candidate_bounds": [
+      48.2,
+      174.1,
+      547.0,
+      672.9
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 842,
+    "inliers": 824
+  },
+  {
+    "id": 70,
+    "source_path": "cardboard/cardboard_TACO_70.jpg",
+    "mad_full_rgb": 42.833,
+    "kc": 770,
+    "ko": 2000,
+    "scale_estimate": 0.804,
+    "rotation_deg": 0.01,
+    "translation_official_scaled": [
+      0.0,
+      120.4
+    ],
+    "mapped_candidate_bounds": [
+      -0.1,
+      120.4,
+      505.2,
+      635.4
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 365,
+    "inliers": 355
+  },
+  {
+    "id": 787,
+    "source_path": "cardboard/cardboard_TACO_787.jpg",
+    "mad_full_rgb": 19.305,
+    "kc": 857,
+    "ko": 1170,
+    "scale_estimate": 1.403,
+    "rotation_deg": 0.01,
+    "translation_official_scaled": [
+      0.3,
+      -0.0
+    ],
+    "mapped_candidate_bounds": [
+      0.2,
+      -0.0,
+      720.0,
+      897.9
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 585,
+    "inliers": 582
+  },
+  {
+    "id": 81,
+    "source_path": "cardboard/cardboard_TACO_81.jpg",
+    "mad_full_rgb": 43.955,
+    "kc": 1446,
+    "ko": 2000,
+    "scale_estimate": 0.808,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      157.3,
+      207.2
+    ],
+    "mapped_candidate_bounds": [
+      157.3,
+      207.2,
+      674.3,
+      724.1
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 404,
+    "inliers": 383
+  },
+  {
+    "id": 869,
+    "source_path": "cardboard/cardboard_TACO_869.jpg",
+    "mad_full_rgb": 30.052,
+    "kc": 553,
+    "ko": 561,
+    "scale_estimate": 1.072,
+    "rotation_deg": -0.01,
+    "translation_official_scaled": [
+      62.2,
+      111.1
+    ],
+    "mapped_candidate_bounds": [
+      62.2,
+      111.0,
+      748.5,
+      720.2
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 342,
+    "inliers": 324
+  },
+  {
+    "id": 870,
+    "source_path": "cardboard/cardboard_TACO_870.jpg",
+    "mad_full_rgb": 22.419,
+    "kc": 892,
+    "ko": 821,
+    "scale_estimate": 0.93,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      320.6,
+      149.3
+    ],
+    "mapped_candidate_bounds": [
+      320.6,
+      149.3,
+      915.5,
+      720.1
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 488,
+    "inliers": 478
+  },
+  {
+    "id": 1000,
+    "source_path": "glass/glass_TACO_1000.jpg",
+    "mad_full_rgb": 52.848,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.419,
+    "rotation_deg": 0.01,
+    "translation_official_scaled": [
+      341.3,
+      151.3
+    ],
+    "mapped_candidate_bounds": [
+      341.2,
+      151.3,
+      609.6,
+      419.6
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 190,
+    "inliers": 188
+  },
+  {
+    "id": 112,
+    "source_path": "glass/glass_TACO_112.jpg",
+    "mad_full_rgb": 63.193,
+    "kc": 1531,
+    "ko": 2000,
+    "scale_estimate": 0.34,
+    "rotation_deg": -0.01,
+    "translation_official_scaled": [
+      568.4,
+      101.7
+    ],
+    "mapped_candidate_bounds": [
+      568.4,
+      101.6,
+      785.6,
+      319.2
+    ],
+    "official_resized_wh": [
+      960,
+      438
+    ],
+    "good_matches": 239,
+    "inliers": 235
+  },
+  {
+    "id": 1160,
+    "source_path": "glass/glass_TACO_1160.jpg",
+    "mad_full_rgb": 70.717,
+    "kc": 749,
+    "ko": 255,
+    "scale_estimate": 0.381,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      529.3,
+      418.5
+    ],
+    "mapped_candidate_bounds": [
+      529.3,
+      418.5,
+      772.6,
+      662.1
+    ],
+    "official_resized_wh": [
+      960,
+      749
+    ],
+    "good_matches": 93,
+    "inliers": 78
+  },
+  {
+    "id": 1336,
+    "source_path": "glass/glass_TACO_1336.jpg",
+    "mad_full_rgb": 53.665,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.449,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      328.1,
+      72.2
+    ],
+    "mapped_candidate_bounds": [
+      328.1,
+      72.2,
+      615.5,
+      359.6
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 164,
+    "inliers": 164
+  },
+  {
+    "id": 1337,
+    "source_path": "glass/glass_TACO_1337.jpg",
+    "mad_full_rgb": 65.766,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.651,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      175.0,
+      283.4
+    ],
+    "mapped_candidate_bounds": [
+      175.0,
+      283.4,
+      591.9,
+      700.3
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 417,
+    "inliers": 413
+  },
+  {
+    "id": 1338,
+    "source_path": "glass/glass_TACO_1338.jpg",
+    "mad_full_rgb": 65.521,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.446,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      154.0,
+      182.8
+    ],
+    "mapped_candidate_bounds": [
+      154.0,
+      182.8,
+      439.6,
+      468.4
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 94,
+    "inliers": 93
+  },
+  {
+    "id": 1373,
+    "source_path": "glass/glass_TACO_1373.jpg",
+    "mad_full_rgb": 57.419,
+    "kc": 2001,
+    "ko": 2001,
+    "scale_estimate": 0.498,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      177.0,
+      473.1
+    ],
+    "mapped_candidate_bounds": [
+      177.0,
+      473.1,
+      495.3,
+      792.0
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 266,
+    "inliers": 264
+  },
+  {
+    "id": 1497,
+    "source_path": "glass/glass_TACO_1497.jpg",
+    "mad_full_rgb": 56.894,
+    "kc": 2000,
+    "ko": 2001,
+    "scale_estimate": 0.34,
+    "rotation_deg": -0.01,
+    "translation_official_scaled": [
+      11.3,
+      103.6
+    ],
+    "mapped_candidate_bounds": [
+      11.3,
+      103.5,
+      228.8,
+      321.4
+    ],
+    "official_resized_wh": [
+      960,
+      438
+    ],
+    "good_matches": 80,
+    "inliers": 79
+  },
+  {
+    "id": 26,
+    "source_path": "glass/glass_TACO_26.jpg",
+    "mad_full_rgb": 57.579,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.877,
+    "rotation_deg": 0.01,
+    "translation_official_scaled": [
+      214.6,
+      291.3
+    ],
+    "mapped_candidate_bounds": [
+      214.6,
+      291.3,
+      775.8,
+      720.1
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 510,
+    "inliers": 505
+  },
+  {
+    "id": 706,
+    "source_path": "glass/glass_TACO_706.jpg",
+    "mad_full_rgb": 33.96,
+    "kc": 451,
+    "ko": 682,
+    "scale_estimate": 1.325,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      8.7,
+      0.0
+    ],
+    "mapped_candidate_bounds": [
+      8.7,
+      0.0,
+      720.0,
+      847.8
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 323,
+    "inliers": 306
+  },
+  {
+    "id": 797,
+    "source_path": "glass/glass_TACO_797.jpg",
+    "mad_full_rgb": 55.17,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.294,
+    "rotation_deg": -0.01,
+    "translation_official_scaled": [
+      139.0,
+      454.3
+    ],
+    "mapped_candidate_bounds": [
+      139.0,
+      454.3,
+      321.9,
+      637.2
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 60,
+    "inliers": 53
+  },
+  {
+    "id": 838,
+    "source_path": "glass/glass_TACO_838.jpg",
+    "mad_full_rgb": 60.883,
+    "kc": 2001,
+    "ko": 2000,
+    "scale_estimate": 0.703,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      358.7,
+      498.8
+    ],
+    "mapped_candidate_bounds": [
+      358.7,
+      498.8,
+      720.0,
+      948.7
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 531,
+    "inliers": 530
+  },
+  {
+    "id": 1483,
+    "source_path": "metal/metal_TACO_1483.jpg",
+    "mad_full_rgb": 61.093,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.389,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      107.4,
+      248.5
+    ],
+    "mapped_candidate_bounds": [
+      107.4,
+      248.5,
+      356.2,
+      496.9
+    ],
+    "official_resized_wh": [
+      438,
+      960
+    ],
+    "good_matches": 199,
+    "inliers": 198
+  },
+  {
+    "id": 19,
+    "source_path": "metal/metal_TACO_19.jpg",
+    "mad_full_rgb": 49.893,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.475,
+    "rotation_deg": 0.01,
+    "translation_official_scaled": [
+      187.7,
+      310.0
+    ],
+    "mapped_candidate_bounds": [
+      187.6,
+      310.0,
+      491.8,
+      614.2
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 277,
+    "inliers": 273
+  },
+  {
+    "id": 20,
+    "source_path": "metal/metal_TACO_20.jpg",
+    "mad_full_rgb": 27.955,
+    "kc": 875,
+    "ko": 1285,
+    "scale_estimate": 0.668,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      30.4,
+      120.8
+    ],
+    "mapped_candidate_bounds": [
+      30.4,
+      120.8,
+      457.6,
+      548.0
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 491,
+    "inliers": 452
+  },
+  {
+    "id": 24,
+    "source_path": "metal/metal_TACO_24.jpg",
+    "mad_full_rgb": 31.54,
+    "kc": 404,
+    "ko": 406,
+    "scale_estimate": 0.905,
+    "rotation_deg": 0.01,
+    "translation_official_scaled": [
+      0.0,
+      247.2
+    ],
+    "mapped_candidate_bounds": [
+      -0.1,
+      247.2,
+      573.0,
+      826.6
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 228,
+    "inliers": 210
+  },
+  {
+    "id": 34,
+    "source_path": "metal/metal_TACO_34.jpg",
+    "mad_full_rgb": 44.572,
+    "kc": 473,
+    "ko": 808,
+    "scale_estimate": 0.89,
+    "rotation_deg": -0.01,
+    "translation_official_scaled": [
+      210.7,
+      303.6
+    ],
+    "mapped_candidate_bounds": [
+      210.7,
+      303.5,
+      720.0,
+      873.3
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 311,
+    "inliers": 303
+  },
+  {
+    "id": 42,
+    "source_path": "metal/metal_TACO_42.jpg",
+    "mad_full_rgb": 64.491,
+    "kc": 2002,
+    "ko": 2000,
+    "scale_estimate": 0.736,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      169.5,
+      335.4
+    ],
+    "mapped_candidate_bounds": [
+      169.5,
+      335.4,
+      640.3,
+      806.2
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 645,
+    "inliers": 643
+  },
+  {
+    "id": 44,
+    "source_path": "metal/metal_TACO_44.jpg",
+    "mad_full_rgb": 52.852,
+    "kc": 1675,
+    "ko": 2000,
+    "scale_estimate": 0.57,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      136.3,
+      191.0
+    ],
+    "mapped_candidate_bounds": [
+      136.3,
+      191.0,
+      500.7,
+      556.0
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 441,
+    "inliers": 421
+  },
+  {
+    "id": 45,
+    "source_path": "metal/metal_TACO_45.jpg",
+    "mad_full_rgb": 49.053,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.693,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      423.0,
+      83.3
+    ],
+    "mapped_candidate_bounds": [
+      423.0,
+      83.3,
+      866.2,
+      526.5
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 700,
+    "inliers": 620
+  },
+  {
+    "id": 55,
+    "source_path": "metal/metal_TACO_55.jpg",
+    "mad_full_rgb": 54.763,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.478,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      196.1,
+      197.7
+    ],
+    "mapped_candidate_bounds": [
+      196.1,
+      197.7,
+      501.3,
+      503.4
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 177,
+    "inliers": 176
+  },
+  {
+    "id": 6,
+    "source_path": "metal/metal_TACO_6.jpg",
+    "mad_full_rgb": 17.422,
+    "kc": 425,
+    "ko": 501,
+    "scale_estimate": 1.203,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      0.1,
+      84.4
+    ],
+    "mapped_candidate_bounds": [
+      0.0,
+      84.4,
+      709.7,
+      854.2
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 291,
+    "inliers": 285
+  },
+  {
+    "id": 68,
+    "source_path": "metal/metal_TACO_68.jpg",
+    "mad_full_rgb": 39.253,
+    "kc": 500,
+    "ko": 343,
+    "scale_estimate": 0.8,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      59.8,
+      48.4
+    ],
+    "mapped_candidate_bounds": [
+      59.7,
+      48.4,
+      571.6,
+      560.3
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 214,
+    "inliers": 208
+  },
+  {
+    "id": 800,
+    "source_path": "metal/metal_TACO_800.jpg",
+    "mad_full_rgb": 18.466,
+    "kc": 330,
+    "ko": 450,
+    "scale_estimate": 1.185,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      0.1,
+      79.3
+    ],
+    "mapped_candidate_bounds": [
+      0.1,
+      79.3,
+      707.4,
+      837.5
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 228,
+    "inliers": 225
+  },
+  {
+    "id": 1016,
+    "source_path": "paper/paper_TACO_1016.jpg",
+    "mad_full_rgb": 62.975,
+    "kc": 2000,
+    "ko": 2001,
+    "scale_estimate": 0.461,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      197.2,
+      409.0
+    ],
+    "mapped_candidate_bounds": [
+      197.2,
+      409.0,
+      492.0,
+      703.4
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 140,
+    "inliers": 133
+  },
+  {
+    "id": 1041,
+    "source_path": "paper/paper_TACO_1041.jpg",
+    "mad_full_rgb": 38.899,
+    "kc": 601,
+    "ko": 1200,
+    "scale_estimate": 0.612,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      56.3,
+      444.7
+    ],
+    "mapped_candidate_bounds": [
+      56.3,
+      444.7,
+      448.2,
+      836.6
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 247,
+    "inliers": 247
+  },
+  {
+    "id": 1136,
+    "source_path": "paper/paper_TACO_1136.jpg",
+    "mad_full_rgb": 43.392,
+    "kc": 499,
+    "ko": 393,
+    "scale_estimate": 0.89,
+    "rotation_deg": 0.02,
+    "translation_official_scaled": [
+      293.8,
+      -0.3
+    ],
+    "mapped_candidate_bounds": [
+      293.6,
+      -0.3,
+      863.6,
+      519.0
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 263,
+    "inliers": 260
+  },
+  {
+    "id": 1172,
+    "source_path": "paper/paper_TACO_1172.jpg",
+    "mad_full_rgb": 48.517,
+    "kc": 1487,
+    "ko": 1092,
+    "scale_estimate": 0.488,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      258.4,
+      377.2
+    ],
+    "mapped_candidate_bounds": [
+      258.4,
+      377.2,
+      570.5,
+      689.3
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 239,
+    "inliers": 222
+  },
+  {
+    "id": 1192,
+    "source_path": "paper/paper_TACO_1192.jpg",
+    "mad_full_rgb": 65.441,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.396,
+    "rotation_deg": -0.01,
+    "translation_official_scaled": [
+      -0.1,
+      466.3
+    ],
+    "mapped_candidate_bounds": [
+      -0.1,
+      466.3,
+      217.8,
+      719.9
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 93,
+    "inliers": 92
+  },
+  {
+    "id": 139,
+    "source_path": "paper/paper_TACO_139.jpg",
+    "mad_full_rgb": 53.512,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.338,
+    "rotation_deg": 0.02,
+    "translation_official_scaled": [
+      -0.1,
+      331.0
+    ],
+    "mapped_candidate_bounds": [
+      -0.1,
+      331.0,
+      162.3,
+      547.1
+    ],
+    "official_resized_wh": [
+      438,
+      960
+    ],
+    "good_matches": 139,
+    "inliers": 138
+  },
+  {
+    "id": 1390,
+    "source_path": "paper/paper_TACO_1390.jpg",
+    "mad_full_rgb": 50.604,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.381,
+    "rotation_deg": 0.01,
+    "translation_official_scaled": [
+      155.1,
+      438.7
+    ],
+    "mapped_candidate_bounds": [
+      155.1,
+      438.7,
+      398.9,
+      682.5
+    ],
+    "official_resized_wh": [
+      540,
+      960
+    ],
+    "good_matches": 45,
+    "inliers": 42
+  },
+  {
+    "id": 59,
+    "source_path": "paper/paper_TACO_59.jpg",
+    "mad_full_rgb": 35.629,
+    "kc": 654,
+    "ko": 930,
+    "scale_estimate": 1.188,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      0.1,
+      199.6
+    ],
+    "mapped_candidate_bounds": [
+      0.1,
+      199.6,
+      709.6,
+      960.2
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 453,
+    "inliers": 449
+  },
+  {
+    "id": 754,
+    "source_path": "paper/paper_TACO_754.jpg",
+    "mad_full_rgb": 27.725,
+    "kc": 1537,
+    "ko": 2000,
+    "scale_estimate": 1.254,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      0.2,
+      30.6
+    ],
+    "mapped_candidate_bounds": [
+      0.2,
+      30.6,
+      683.8,
+      833.4
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 958,
+    "inliers": 957
+  },
+  {
+    "id": 874,
+    "source_path": "paper/paper_TACO_874.jpg",
+    "mad_full_rgb": 49.682,
+    "kc": 2000,
+    "ko": 1719,
+    "scale_estimate": 0.749,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      157.6,
+      277.5
+    ],
+    "mapped_candidate_bounds": [
+      157.6,
+      277.5,
+      636.9,
+      720.1
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 709,
+    "inliers": 680
+  },
+  {
+    "id": 939,
+    "source_path": "paper/paper_TACO_939.jpg",
+    "mad_full_rgb": 83.732,
+    "kc": 2000,
+    "ko": 2001,
+    "scale_estimate": 0.393,
+    "rotation_deg": -0.01,
+    "translation_official_scaled": [
+      286.0,
+      278.7
+    ],
+    "mapped_candidate_bounds": [
+      286.0,
+      278.7,
+      537.8,
+      530.5
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 50,
+    "inliers": 46
+  },
+  {
+    "id": 983,
+    "source_path": "paper/paper_TACO_983.jpg",
+    "mad_full_rgb": 49.753,
+    "kc": 2000,
+    "ko": 2001,
+    "scale_estimate": 0.38,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      141.3,
+      386.0
+    ],
+    "mapped_candidate_bounds": [
+      141.3,
+      386.0,
+      384.6,
+      628.9
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 83,
+    "inliers": 81
+  },
+  {
+    "id": 1039,
+    "source_path": "plastic/plastic_TACO_1039.jpg",
+    "mad_full_rgb": 57.256,
+    "kc": 2001,
+    "ko": 2000,
+    "scale_estimate": 0.933,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      56.4,
+      276.4
+    ],
+    "mapped_candidate_bounds": [
+      56.4,
+      276.4,
+      653.5,
+      873.5
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 1042,
+    "inliers": 1038
+  },
+  {
+    "id": 1131,
+    "source_path": "plastic/plastic_TACO_1131.jpg",
+    "mad_full_rgb": 58.742,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.611,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      215.0,
+      128.9
+    ],
+    "mapped_candidate_bounds": [
+      215.0,
+      128.9,
+      606.3,
+      520.3
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 323,
+    "inliers": 322
+  },
+  {
+    "id": 13,
+    "source_path": "plastic/plastic_TACO_13.jpg",
+    "mad_full_rgb": 31.639,
+    "kc": 1014,
+    "ko": 1712,
+    "scale_estimate": 1.212,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      64.2,
+      38.0
+    ],
+    "mapped_candidate_bounds": [
+      64.2,
+      38.0,
+      720.1,
+      813.9
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 742,
+    "inliers": 728
+  },
+  {
+    "id": 1307,
+    "source_path": "plastic/plastic_TACO_1307.jpg",
+    "mad_full_rgb": 38.67,
+    "kc": 1927,
+    "ko": 2001,
+    "scale_estimate": 0.823,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      176.7,
+      143.2
+    ],
+    "mapped_candidate_bounds": [
+      176.7,
+      143.2,
+      703.5,
+      670.0
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 615,
+    "inliers": 601
+  },
+  {
+    "id": 15,
+    "source_path": "plastic/plastic_TACO_15.jpg",
+    "mad_full_rgb": 26.019,
+    "kc": 255,
+    "ko": 416,
+    "scale_estimate": 1.394,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      -0.1,
+      13.3
+    ],
+    "mapped_candidate_bounds": [
+      -0.1,
+      13.2,
+      649.5,
+      905.3
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 168,
+    "inliers": 162
+  },
+  {
+    "id": 686,
+    "source_path": "plastic/plastic_TACO_686.jpg",
+    "mad_full_rgb": 61.933,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.585,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      165.9,
+      280.0
+    ],
+    "mapped_candidate_bounds": [
+      165.9,
+      280.0,
+      540.3,
+      653.7
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 195,
+    "inliers": 181
+  },
+  {
+    "id": 703,
+    "source_path": "plastic/plastic_TACO_703.jpg",
+    "mad_full_rgb": 45.275,
+    "kc": 2001,
+    "ko": 2000,
+    "scale_estimate": 0.715,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      116.1,
+      167.6
+    ],
+    "mapped_candidate_bounds": [
+      116.1,
+      167.6,
+      573.5,
+      624.9
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 508,
+    "inliers": 495
+  },
+  {
+    "id": 73,
+    "source_path": "plastic/plastic_TACO_73.jpg",
+    "mad_full_rgb": 28.584,
+    "kc": 799,
+    "ko": 1119,
+    "scale_estimate": 1.254,
+    "rotation_deg": -0.01,
+    "translation_official_scaled": [
+      0.2,
+      157.7
+    ],
+    "mapped_candidate_bounds": [
+      0.2,
+      157.6,
+      720.0,
+      960.1
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 553,
+    "inliers": 547
+  },
+  {
+    "id": 794,
+    "source_path": "plastic/plastic_TACO_794.jpg",
+    "mad_full_rgb": 27.057,
+    "kc": 2001,
+    "ko": 2000,
+    "scale_estimate": 0.951,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      16.7,
+      166.8
+    ],
+    "mapped_candidate_bounds": [
+      16.7,
+      166.7,
+      625.3,
+      775.3
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 985,
+    "inliers": 976
+  },
+  {
+    "id": 833,
+    "source_path": "plastic/plastic_TACO_833.jpg",
+    "mad_full_rgb": 84.949,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.593,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      257.5,
+      590.8
+    ],
+    "mapped_candidate_bounds": [
+      257.5,
+      590.8,
+      637.3,
+      959.9
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 294,
+    "inliers": 288
+  },
+  {
+    "id": 1115,
+    "source_path": "trash/trash_TACO_1115.jpg",
+    "mad_full_rgb": 72.848,
+    "kc": 1957,
+    "ko": 2000,
+    "scale_estimate": 0.772,
+    "rotation_deg": -0.01,
+    "translation_official_scaled": [
+      153.4,
+      320.8
+    ],
+    "mapped_candidate_bounds": [
+      153.4,
+      320.7,
+      647.6,
+      720.0
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 407,
+    "inliers": 402
+  },
+  {
+    "id": 1135,
+    "source_path": "trash/trash_TACO_1135.jpg",
+    "mad_full_rgb": 27.597,
+    "kc": 65,
+    "ko": 404,
+    "scale_estimate": 0.307,
+    "rotation_deg": -0.02,
+    "translation_official_scaled": [
+      372.7,
+      239.6
+    ],
+    "mapped_candidate_bounds": [
+      372.7,
+      239.6,
+      569.2,
+      436.4
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 43,
+    "inliers": 42
+  },
+  {
+    "id": 689,
+    "source_path": "trash/trash_TACO_689.jpg",
+    "mad_full_rgb": 69.054,
+    "kc": 1291,
+    "ko": 1541,
+    "scale_estimate": 0.779,
+    "rotation_deg": -0.01,
+    "translation_official_scaled": [
+      18.4,
+      140.2
+    ],
+    "mapped_candidate_bounds": [
+      18.4,
+      140.2,
+      516.8,
+      638.5
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 620,
+    "inliers": 592
+  },
+  {
+    "id": 690,
+    "source_path": "trash/trash_TACO_690.jpg",
+    "mad_full_rgb": 72.611,
+    "kc": 2000,
+    "ko": 2001,
+    "scale_estimate": 0.408,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      318.4,
+      366.6
+    ],
+    "mapped_candidate_bounds": [
+      318.4,
+      366.6,
+      579.5,
+      627.8
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 204,
+    "inliers": 200
+  },
+  {
+    "id": 698,
+    "source_path": "trash/trash_TACO_698.jpg",
+    "mad_full_rgb": 61.344,
+    "kc": 2001,
+    "ko": 2000,
+    "scale_estimate": 0.321,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      286.3,
+      401.6
+    ],
+    "mapped_candidate_bounds": [
+      286.3,
+      401.5,
+      491.3,
+      606.9
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 213,
+    "inliers": 205
+  },
+  {
+    "id": 712,
+    "source_path": "trash/trash_TACO_712.jpg",
+    "mad_full_rgb": 41.739,
+    "kc": 737,
+    "ko": 1069,
+    "scale_estimate": 0.813,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      66.4,
+      316.5
+    ],
+    "mapped_candidate_bounds": [
+      66.4,
+      316.5,
+      586.5,
+      836.7
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 338,
+    "inliers": 327
+  },
+  {
+    "id": 72,
+    "source_path": "trash/trash_TACO_72.jpg",
+    "mad_full_rgb": 33.938,
+    "kc": 1031,
+    "ko": 1442,
+    "scale_estimate": 0.709,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      124.0,
+      198.7
+    ],
+    "mapped_candidate_bounds": [
+      124.0,
+      198.7,
+      577.9,
+      652.6
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 408,
+    "inliers": 400
+  },
+  {
+    "id": 747,
+    "source_path": "trash/trash_TACO_747.jpg",
+    "mad_full_rgb": 82.766,
+    "kc": 2000,
+    "ko": 2001,
+    "scale_estimate": 0.294,
+    "rotation_deg": -0.03,
+    "translation_official_scaled": [
+      251.6,
+      424.9
+    ],
+    "mapped_candidate_bounds": [
+      251.6,
+      424.8,
+      408.1,
+      581.6
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 38,
+    "inliers": 36
+  },
+  {
+    "id": 763,
+    "source_path": "trash/trash_TACO_763.jpg",
+    "mad_full_rgb": 72.552,
+    "kc": 248,
+    "ko": 2000,
+    "scale_estimate": 0.294,
+    "rotation_deg": -0.02,
+    "translation_official_scaled": [
+      266.2,
+      375.4
+    ],
+    "mapped_candidate_bounds": [
+      266.2,
+      375.4,
+      438.0,
+      547.2
+    ],
+    "official_resized_wh": [
+      651,
+      960
+    ],
+    "good_matches": 71,
+    "inliers": 71
+  },
+  {
+    "id": 771,
+    "source_path": "trash/trash_TACO_771.jpg",
+    "mad_full_rgb": 56.524,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.376,
+    "rotation_deg": -0.02,
+    "translation_official_scaled": [
+      430.0,
+      240.1
+    ],
+    "mapped_candidate_bounds": [
+      430.0,
+      240.0,
+      670.5,
+      480.2
+    ],
+    "official_resized_wh": [
+      960,
+      720
+    ],
+    "good_matches": 80,
+    "inliers": 79
+  },
+  {
+    "id": 815,
+    "source_path": "trash/trash_TACO_815.jpg",
+    "mad_full_rgb": 49.98,
+    "kc": 956,
+    "ko": 745,
+    "scale_estimate": 0.708,
+    "rotation_deg": -0.0,
+    "translation_official_scaled": [
+      81.1,
+      241.1
+    ],
+    "mapped_candidate_bounds": [
+      81.1,
+      241.1,
+      534.4,
+      694.4
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 372,
+    "inliers": 365
+  },
+  {
+    "id": 844,
+    "source_path": "trash/trash_TACO_844.jpg",
+    "mad_full_rgb": 74.012,
+    "kc": 2000,
+    "ko": 2000,
+    "scale_estimate": 0.333,
+    "rotation_deg": 0.0,
+    "translation_official_scaled": [
+      405.4,
+      556.0
+    ],
+    "mapped_candidate_bounds": [
+      405.4,
+      556.0,
+      618.7,
+      769.2
+    ],
+    "official_resized_wh": [
+      720,
+      960
+    ],
+    "good_matches": 130,
+    "inliers": 126
+  }
+]

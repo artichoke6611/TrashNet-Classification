@@ -1,0 +1,8 @@
+class_id,name,name_zh,received_candidates,excluded_external_public,local_untagged,hold_for_A,substantive_local_candidates,verified_group_originals,verified_for_real_test,verified_for_real_dev,real_test_min_per_class,confirmed_real_test_shortfall,untagged_max_possible_shortfall_if_all_accepted
+0,cardboard,纸板,16,15,1,1,0,0,0,0,10,10,9
+1,glass,玻璃,16,16,0,0,0,0,0,0,10,10,10
+2,metal,金属,16,15,1,1,0,0,0,0,10,10,9
+3,paper,纸张,16,13,3,3,0,0,0,0,10,10,7
+4,plastic,塑料,16,13,3,1,2,0,0,0,10,10,7
+5,trash,其他垃圾,16,16,0,0,0,0,0,0,10,10,10
+,total,合计,96,88,8,6,2,0,0,0,60,60,52

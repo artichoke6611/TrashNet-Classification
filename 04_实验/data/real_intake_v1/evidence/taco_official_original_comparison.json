@@ -1,0 +1,1498 @@
+[
+  {
+    "source_path": "cardboard/cardboard_TACO_1.jpg",
+    "taco_id": 1,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      507,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 16.588,
+    "pearson_rgb": 0.896,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_1165.jpg",
+    "taco_id": 1165,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 33.868,
+    "pearson_rgb": 0.7054,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_1450.jpg",
+    "taco_id": 1450,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      600
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 50.693,
+    "pearson_rgb": 0.23926,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_204.jpg",
+    "taco_id": 204,
+    "official_size": [
+      1824,
+      4000
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      519,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 58.952,
+    "pearson_rgb": 0.13815,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_206.jpg",
+    "taco_id": 206,
+    "official_size": [
+      1824,
+      4000
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      484,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 45.853,
+    "pearson_rgb": 0.3715,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_213.jpg",
+    "taco_id": 213,
+    "official_size": [
+      1824,
+      4000
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      292,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 3.169,
+    "pearson_rgb": 0.99785,
+    "resample_best": "L"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_49.jpg",
+    "taco_id": 49,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      556,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 32.457,
+    "pearson_rgb": 0.70923,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_692.jpg",
+    "taco_id": 692,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 48.813,
+    "pearson_rgb": 0.42104,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_70.jpg",
+    "taco_id": 70,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      628,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 42.833,
+    "pearson_rgb": 0.47391,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_787.jpg",
+    "taco_id": 787,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      513,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 19.305,
+    "pearson_rgb": 0.76785,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_81.jpg",
+    "taco_id": 81,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 43.955,
+    "pearson_rgb": 0.30397,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_821.jpg",
+    "taco_id": 821,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      480
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.515,
+    "pearson_rgb": 0.99893,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_823.jpg",
+    "taco_id": 823,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.386,
+    "pearson_rgb": 0.99859,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_869.jpg",
+    "taco_id": 869,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      568
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 30.052,
+    "pearson_rgb": 0.50798,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_870.jpg",
+    "taco_id": 870,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      614
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 22.419,
+    "pearson_rgb": 0.43136,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_0.jpg",
+    "taco_id": 0,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 2.558,
+    "pearson_rgb": 0.99773,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_1000.jpg",
+    "taco_id": 1000,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 52.848,
+    "pearson_rgb": 0.23225,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_112.jpg",
+    "taco_id": 112,
+    "official_size": [
+      4000,
+      1824
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      639,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 63.193,
+    "pearson_rgb": 0.38369,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_1160.jpg",
+    "taco_id": 1160,
+    "official_size": [
+      2815,
+      2195
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      639,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 70.717,
+    "pearson_rgb": -0.06587,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_1336.jpg",
+    "taco_id": 1336,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 53.665,
+    "pearson_rgb": 0.48016,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_1337.jpg",
+    "taco_id": 1337,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 65.766,
+    "pearson_rgb": 0.09419,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_1338.jpg",
+    "taco_id": 1338,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 65.521,
+    "pearson_rgb": 0.11817,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_1373.jpg",
+    "taco_id": 1373,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      639,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 57.419,
+    "pearson_rgb": 0.52169,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_1497.jpg",
+    "taco_id": 1497,
+    "official_size": [
+      4000,
+      1824
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      639,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 56.894,
+    "pearson_rgb": 0.20706,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_26.jpg",
+    "taco_id": 26,
+    "official_size": [
+      2049,
+      1537
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      489
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 57.579,
+    "pearson_rgb": 0.03064,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_706.jpg",
+    "taco_id": 706,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      537,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 33.96,
+    "pearson_rgb": 0.72754,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_793.jpg",
+    "taco_id": 793,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 2.09,
+    "pearson_rgb": 0.99889,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_797.jpg",
+    "taco_id": 797,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      622,
+      622
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 55.17,
+    "pearson_rgb": 0.09857,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_80.jpg",
+    "taco_id": 80,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 2.256,
+    "pearson_rgb": 0.99741,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_838.jpg",
+    "taco_id": 838,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      514,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 60.883,
+    "pearson_rgb": 0.14173,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "glass/glass_TACO_839.jpg",
+    "taco_id": 839,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.263,
+    "pearson_rgb": 0.99898,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_1483.jpg",
+    "taco_id": 1483,
+    "official_size": [
+      1824,
+      4000
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      639
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 61.093,
+    "pearson_rgb": 0.04838,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_16.jpg",
+    "taco_id": 16,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.785,
+    "pearson_rgb": 0.99931,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_19.jpg",
+    "taco_id": 19,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 49.893,
+    "pearson_rgb": 0.11254,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_20.jpg",
+    "taco_id": 20,
+    "official_size": [
+      2049,
+      1537
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 27.955,
+    "pearson_rgb": 0.53714,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_21.jpg",
+    "taco_id": 21,
+    "official_size": [
+      2049,
+      1537
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      480
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.951,
+    "pearson_rgb": 0.99885,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_24.jpg",
+    "taco_id": 24,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      633,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 31.54,
+    "pearson_rgb": 0.6004,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_34.jpg",
+    "taco_id": 34,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      572,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 44.572,
+    "pearson_rgb": 0.46742,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_42.jpg",
+    "taco_id": 42,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 64.491,
+    "pearson_rgb": 0.05679,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_44.jpg",
+    "taco_id": 44,
+    "official_size": [
+      2049,
+      1537
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      639,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 52.852,
+    "pearson_rgb": 0.26277,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_45.jpg",
+    "taco_id": 45,
+    "official_size": [
+      2049,
+      1537
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 49.053,
+    "pearson_rgb": 0.25434,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_55.jpg",
+    "taco_id": 55,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      639,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 54.763,
+    "pearson_rgb": 0.0393,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_6.jpg",
+    "taco_id": 6,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      590,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 17.422,
+    "pearson_rgb": 0.62897,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_68.jpg",
+    "taco_id": 68,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 39.253,
+    "pearson_rgb": 0.64266,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_800.jpg",
+    "taco_id": 800,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      597,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 18.466,
+    "pearson_rgb": 0.88301,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "metal/metal_TACO_818.jpg",
+    "taco_id": 818,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.336,
+    "pearson_rgb": 0.99772,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_1016.jpg",
+    "taco_id": 1016,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      639
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 62.975,
+    "pearson_rgb": 0.1159,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_1041.jpg",
+    "taco_id": 1041,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 38.899,
+    "pearson_rgb": 0.24274,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_1136.jpg",
+    "taco_id": 1136,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      583
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 43.392,
+    "pearson_rgb": 0.58205,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_1172.jpg",
+    "taco_id": 1172,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 48.517,
+    "pearson_rgb": 0.44655,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_1192.jpg",
+    "taco_id": 1192,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      550,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 65.441,
+    "pearson_rgb": 0.08168,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_139.jpg",
+    "taco_id": 139,
+    "official_size": [
+      1824,
+      4000
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      481,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 53.512,
+    "pearson_rgb": -0.11768,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_1390.jpg",
+    "taco_id": 1390,
+    "official_size": [
+      2268,
+      4032
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 50.604,
+    "pearson_rgb": 0.20373,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_59.jpg",
+    "taco_id": 59,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      597,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 35.629,
+    "pearson_rgb": 0.57008,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_754.jpg",
+    "taco_id": 754,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      545,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 27.725,
+    "pearson_rgb": 0.71993,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_850.jpg",
+    "taco_id": 850,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.539,
+    "pearson_rgb": 0.99688,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_874.jpg",
+    "taco_id": 874,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      591
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 49.682,
+    "pearson_rgb": 0.37797,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_939.jpg",
+    "taco_id": 939,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 83.732,
+    "pearson_rgb": -0.13545,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "paper/paper_TACO_983.jpg",
+    "taco_id": 983,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      639
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 49.753,
+    "pearson_rgb": 0.39097,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_1039.jpg",
+    "taco_id": 1039,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 57.256,
+    "pearson_rgb": 0.41205,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_1131.jpg",
+    "taco_id": 1131,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 58.742,
+    "pearson_rgb": 0.21542,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_1155.jpg",
+    "taco_id": 1155,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.015,
+    "pearson_rgb": 0.99804,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_13.jpg",
+    "taco_id": 13,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      541,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 31.639,
+    "pearson_rgb": 0.67828,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_1307.jpg",
+    "taco_id": 1307,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 38.67,
+    "pearson_rgb": 0.13235,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_14.jpg",
+    "taco_id": 14,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.388,
+    "pearson_rgb": 0.9991,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_15.jpg",
+    "taco_id": 15,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      466,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 26.019,
+    "pearson_rgb": 0.81504,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_43.jpg",
+    "taco_id": 43,
+    "official_size": [
+      1537,
+      2049
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.524,
+    "pearson_rgb": 0.99941,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_686.jpg",
+    "taco_id": 686,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      639
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 61.933,
+    "pearson_rgb": 0.24606,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_703.jpg",
+    "taco_id": 703,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 45.275,
+    "pearson_rgb": 0.40862,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_73.jpg",
+    "taco_id": 73,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      574,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 28.584,
+    "pearson_rgb": 0.62788,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_794.jpg",
+    "taco_id": 794,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 27.057,
+    "pearson_rgb": 0.80628,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "plastic/plastic_TACO_833.jpg",
+    "taco_id": 833,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      622
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 84.949,
+    "pearson_rgb": 0.09762,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_1115.jpg",
+    "taco_id": 1115,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      517
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 72.848,
+    "pearson_rgb": -0.0227,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_1135.jpg",
+    "taco_id": 1135,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      639,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 27.597,
+    "pearson_rgb": 0.21544,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_689.jpg",
+    "taco_id": 689,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 69.054,
+    "pearson_rgb": 0.09528,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_69.jpg",
+    "taco_id": 69,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      480
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 1.941,
+    "pearson_rgb": 0.99876,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_690.jpg",
+    "taco_id": 690,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 72.611,
+    "pearson_rgb": 0.081,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_698.jpg",
+    "taco_id": 698,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      639,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 61.344,
+    "pearson_rgb": -0.07521,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_712.jpg",
+    "taco_id": 712,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 41.739,
+    "pearson_rgb": 0.47205,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_72.jpg",
+    "taco_id": 72,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 33.938,
+    "pearson_rgb": 0.55389,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_747.jpg",
+    "taco_id": 747,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      532,
+      533
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 82.766,
+    "pearson_rgb": 0.01334,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_763.jpg",
+    "taco_id": 763,
+    "official_size": [
+      2214,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      584,
+      584
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 72.552,
+    "pearson_rgb": 0.10325,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_771.jpg",
+    "taco_id": 771,
+    "official_size": [
+      3264,
+      2448
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      639
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 56.524,
+    "pearson_rgb": 0.19172,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_79.jpg",
+    "taco_id": 79,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 2.089,
+    "pearson_rgb": 0.99831,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_792.jpg",
+    "taco_id": 792,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 2.097,
+    "pearson_rgb": 0.99806,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_815.jpg",
+    "taco_id": 815,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 49.98,
+    "pearson_rgb": 0.37566,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_844.jpg",
+    "taco_id": 844,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      640,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 74.012,
+    "pearson_rgb": 0.15698,
+    "resample_best": "B"
+  },
+  {
+    "source_path": "trash/trash_TACO_92.jpg",
+    "taco_id": 92,
+    "official_size": [
+      2448,
+      3264
+    ],
+    "official_orientation_tag": null,
+    "candidate_size": [
+      480,
+      640
+    ],
+    "align_variant": "identity",
+    "mad_rgb_0_255": 2.125,
+    "pearson_rgb": 0.99783,
+    "resample_best": "B"
+  }
+]

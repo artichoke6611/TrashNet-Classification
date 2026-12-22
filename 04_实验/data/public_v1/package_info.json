@@ -1,0 +1,10 @@
+{
+  "version": "public_v1",
+  "archive": "public_v1.zip",
+  "sha256": "d3efbe3c173486179a1c92aa02d71cc681b57cb8b9052cb892caf118763bdb87",
+  "entries": 2521,
+  "uncompressed_bytes": 43201834,
+  "scope": "public images only; no real photos, models, original personal EXIF, or private links",
+  "manifest": "public_v1.txt",
+  "manifest_sha256": "b8b211c92bc473ac2791c3eb71bdc63ac13d882da0d07b45c16c8358ee0b89fe"
+}

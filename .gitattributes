@@ -1,1 +1,7 @@
+# Text artifacts and manifests are byte-reproducible across Windows/Linux checkouts.
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.png binary
 02_数据/清单/*.txt text eol=lf

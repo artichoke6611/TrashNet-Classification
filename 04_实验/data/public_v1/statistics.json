@@ -1,0 +1,74 @@
+{
+  "version": "public_v1",
+  "seed": 42,
+  "ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "raw_total": 2527,
+  "excluded_total": 6,
+  "retained_total": 2521,
+  "phash_threshold": 10,
+  "group_count": 2443,
+  "groups_of_size": {
+    "1": 2376,
+    "2": 60,
+    "3": 5,
+    "4": 1,
+    "6": 1
+  },
+  "manifest": "public_v1.txt",
+  "manifest_sha256": "b8b211c92bc473ac2791c3eb71bdc63ac13d882da0d07b45c16c8358ee0b89fe",
+  "manifest_entries": 2521,
+  "classes": {
+    "cardboard": {
+      "raw": 403,
+      "dropped": 0,
+      "retained": 403,
+      "train": 282,
+      "val": 60,
+      "test": 61
+    },
+    "glass": {
+      "raw": 501,
+      "dropped": 3,
+      "retained": 498,
+      "train": 349,
+      "val": 75,
+      "test": 74
+    },
+    "metal": {
+      "raw": 410,
+      "dropped": 1,
+      "retained": 409,
+      "train": 286,
+      "val": 61,
+      "test": 62
+    },
+    "paper": {
+      "raw": 594,
+      "dropped": 0,
+      "retained": 594,
+      "train": 416,
+      "val": 89,
+      "test": 89
+    },
+    "plastic": {
+      "raw": 482,
+      "dropped": 2,
+      "retained": 480,
+      "train": 336,
+      "val": 72,
+      "test": 72
+    },
+    "trash": {
+      "raw": 137,
+      "dropped": 0,
+      "retained": 137,
+      "train": 96,
+      "val": 21,
+      "test": 20
+    }
+  }
+}

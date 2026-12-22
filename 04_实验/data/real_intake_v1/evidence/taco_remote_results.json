@@ -1,0 +1,1234 @@
+[
+  {
+    "source_path": "cardboard/cardboard_TACO_1.jpg",
+    "taco_id": 1,
+    "official_file_name": "batch_1/000008.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47803331152_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "ee0f1ffff44634987fc0ef31c8736745c024f8298b34a558cf79723e3e81c319",
+    "official_thumb_bytes": 53438,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_1165.jpg",
+    "taco_id": 1165,
+    "official_file_name": "batch_6/000009.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47066807424_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "24051a1b5945c89187d2138d8caa7f47b33c21599f65a419bd3bfa9d2f42d62d",
+    "official_thumb_bytes": 26063,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_1450.jpg",
+    "taco_id": 1450,
+    "official_file_name": "batch_9/000050.jpg",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48661293747_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "1f7bf56966972411593faf37f4c6dfd236f0e3549c1a22b870fe4180a28220c4",
+    "official_thumb_bytes": 123604,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_204.jpg",
+    "taco_id": 204,
+    "official_file_name": "batch_11/000003.jpg",
+    "official_original_size": [
+      1824,
+      4000
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48694037636_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "7f5440576d75188367a8489a30c822a24cda1423c210a06ca4abc977ff6f89be",
+    "official_thumb_bytes": 40687,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_206.jpg",
+    "taco_id": 206,
+    "official_file_name": "batch_11/000005.jpg",
+    "official_original_size": [
+      1824,
+      4000
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48694037361_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "f68672361f8e7f14e5509306bc4a54d2af7eea6484598a4ea4242952fe7b6a47",
+    "official_thumb_bytes": 30819,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_213.jpg",
+    "taco_id": 213,
+    "official_file_name": "batch_11/000012.jpg",
+    "official_original_size": [
+      1824,
+      4000
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48693696003_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "33bd09c5d5e89978befe09f4435ff87389dffb672b3fa14a1fbbcf596883088b",
+    "official_thumb_bytes": 50937,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_49.jpg",
+    "taco_id": 49,
+    "official_file_name": "batch_1/000067.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32911405727_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "d393c09ed2d96f0d215796c9716d5b5c92776a5640689141ebdd2a9a3dc5d559",
+    "official_thumb_bytes": 42928,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_692.jpg",
+    "taco_id": 692,
+    "official_file_name": "batch_2/000008.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/33978354478_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "bbb22d3b32713ada6361fdb7f6890fd3d706d82969a597fb2210756c6661e425",
+    "official_thumb_bytes": 85361,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_70.jpg",
+    "taco_id": 70,
+    "official_file_name": "batch_1/000092.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/40888908063_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "cc4b36c4af8891d95aafd0461a4cae1936a502bef51ff5eb6ddd15533adf3b26",
+    "official_thumb_bytes": 38559,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_787.jpg",
+    "taco_id": 787,
+    "official_file_name": "batch_3/IMG_5002.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47855757651_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "7c5134258435551f0cb9bd6a6a82c803483a74bb9164588085c6b91b66322aee",
+    "official_thumb_bytes": 51792,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_81.jpg",
+    "taco_id": 81,
+    "official_file_name": "batch_1/000102.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47803367282_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "e9d52de44141ca35b74e7722d32d1cdc4e6e8b4d6942f242a992bba3c151421a",
+    "official_thumb_bytes": 85623,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_821.jpg",
+    "taco_id": 821,
+    "official_file_name": "batch_3/IMG_4875.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/40889158193_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "8df0ad2ad70be4b293d9dabd1e5d9dd51d1e5e118e903bce6166e4a5dd631bcd",
+    "official_thumb_bytes": 30722,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_823.jpg",
+    "taco_id": 823,
+    "official_file_name": "batch_3/IMG_4877.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47066341784_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "745b1b13950b7cad0d5d44a07ad2d39e2a87c99029d5144256b842e0056e1ba7",
+    "official_thumb_bytes": 29645,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_869.jpg",
+    "taco_id": 869,
+    "official_file_name": "batch_3/IMG_5063.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47803646592_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "0ac8b4f97c0506bcc083b59f2a4427bb86e6733274bb23421e9a8607f732f00e",
+    "official_thumb_bytes": 28360,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "cardboard/cardboard_TACO_870.jpg",
+    "taco_id": 870,
+    "official_file_name": "batch_3/IMG_5064.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32911713097_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "e3da0177122563d48a1c2aa911f50b7f9f0b122d9aacc65eeeecd1cbcea2ae91",
+    "official_thumb_bytes": 29175,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_0.jpg",
+    "taco_id": 0,
+    "official_file_name": "batch_1/000006.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/33978196618_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "dcde3b5b3de7c88fdb7435ece93d34552747fb04565a188aae099ef90890ee5a",
+    "official_thumb_bytes": 63455,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "glass/glass_TACO_1000.jpg",
+    "taco_id": 1000,
+    "official_file_name": "batch_5/000101.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47803954422_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "72cda0a2dff390bacbfc514f45038ea5e80f95c5ebf56a7ca0763c243a69702d",
+    "official_thumb_bytes": 109150,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_112.jpg",
+    "taco_id": 112,
+    "official_file_name": "batch_10/000011.jpg",
+    "official_original_size": [
+      4000,
+      1824
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48694150056_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "17b89b700b7b89bf83353c409dac48d08c25deb3a2e465fc03a20e65b3e4ac8d",
+    "official_thumb_bytes": 53105,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_1160.jpg",
+    "taco_id": 1160,
+    "official_file_name": "batch_6/000015.JPG",
+    "official_original_size": [
+      2815,
+      2195
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/40889638173_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "25ffcc9a8ac9eca622ac1e0e130f7ce51cf8efba74ca37c197f5c223b6587c8a",
+    "official_thumb_bytes": 31299,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_1336.jpg",
+    "taco_id": 1336,
+    "official_file_name": "batch_8/000036.jpg",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48580365266_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "4a745e7b942e8bf3ab713ddc42a1194f2aa7fad1dd654ccfd39f9e976c47b4a0",
+    "official_thumb_bytes": 121845,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_1337.jpg",
+    "taco_id": 1337,
+    "official_file_name": "batch_8/000037.jpg",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48580510502_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "c001b1ed8badbcaffe10ac2cdfa8a9673292b18fe6227303cb42ef915b2e2d69",
+    "official_thumb_bytes": 166738,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_1338.jpg",
+    "taco_id": 1338,
+    "official_file_name": "batch_8/000038.jpg",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48580510147_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "b1e46aacf9cfa8a1fb3765fbc5e029f600c6d3c84f686f736db8f33924a645b7",
+    "official_thumb_bytes": 163693,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_1373.jpg",
+    "taco_id": 1373,
+    "official_file_name": "batch_8/000073.jpg",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48468030046_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "8f399b1931a6172b0e4db9a2be5557217dfe7e991099b91e9f026c295d4c7538",
+    "official_thumb_bytes": 74152,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_1497.jpg",
+    "taco_id": 1497,
+    "official_file_name": "batch_9/000097.jpg",
+    "official_original_size": [
+      4000,
+      1824
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48694319577_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "68f2dae62d4c705da85cb0585603d80edc2d242de44db4268c4ad2d6ac3aa39c",
+    "official_thumb_bytes": 78181,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_26.jpg",
+    "taco_id": 26,
+    "official_file_name": "batch_1/000022.jpg",
+    "official_original_size": [
+      2049,
+      1537
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939254875_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "a927d7542ccb756bca57ce9ca2f82464b8e5c2c5f86596caca0a2c259bf41850",
+    "official_thumb_bytes": 105478,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_706.jpg",
+    "taco_id": 706,
+    "official_file_name": "batch_2/000024.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32911562237_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "1b2a106aa8a50cb756c726430e5fcd2f24cfff7a22d8a42bd892702a4857fe17",
+    "official_thumb_bytes": 40739,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_793.jpg",
+    "taco_id": 793,
+    "official_file_name": "batch_3/IMG_5042.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47855759571_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "bcb626759a0828fbc51ab998595b5f13dfdc7a194df5ff11e838cd8eca2684f2",
+    "official_thumb_bytes": 57314,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "glass/glass_TACO_797.jpg",
+    "taco_id": 797,
+    "official_file_name": "batch_3/IMG_5046.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47066320004_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "9513129fc62c43ae77e843b85ebb5a3d17a4405a10cd9f4b285a783bd7b04ee4",
+    "official_thumb_bytes": 112400,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_80.jpg",
+    "taco_id": 80,
+    "official_file_name": "batch_1/000101.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/33978228348_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "a73d5040da012980a333a03050aa1e8d277157c9bc9593776a6b803e9c6631b1",
+    "official_thumb_bytes": 65562,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "glass/glass_TACO_838.jpg",
+    "taco_id": 838,
+    "official_file_name": "batch_3/IMG_4913.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47066361194_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "f205fe7685e27bad69603884ce3db2b0cfa6a6513122e0581e21012ff288824f",
+    "official_thumb_bytes": 87376,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "glass/glass_TACO_839.jpg",
+    "taco_id": 839,
+    "official_file_name": "batch_3/IMG_4914.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/40889179093_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "cfa43053cc0d4adfc871a89a05ad539283147f3e52e9818e7bc5beaeb51743a8",
+    "official_thumb_bytes": 24736,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "metal/metal_TACO_1483.jpg",
+    "taco_id": 1483,
+    "official_file_name": "batch_9/000083.jpg",
+    "official_original_size": [
+      1824,
+      4000
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48700817128_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "12585ac3a6a0ffe0e93fd3637828eccd6b2057a6c98a9602788c7db0286debb0",
+    "official_thumb_bytes": 89849,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_16.jpg",
+    "taco_id": 16,
+    "official_file_name": "batch_1/000060.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/33978204438_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "26d98cbeec6cadd37060d25b9ee2aaee4043f1848cb83cd1daf0240960835065",
+    "official_thumb_bytes": 39449,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "metal/metal_TACO_19.jpg",
+    "taco_id": 19,
+    "official_file_name": "batch_1/000032.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32911398817_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "e5eacfe27918fb9205a3aa4a68abd20c879dcd3fe66bd71b1d0ff3f83f8b699c",
+    "official_thumb_bytes": 115703,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_20.jpg",
+    "taco_id": 20,
+    "official_file_name": "batch_1/000040.jpg",
+    "official_original_size": [
+      2049,
+      1537
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47855508601_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "0dd57417d57ae1b4f210da035ac4d1c20d600115805ee6ceb9fcf2fd3b24fc0c",
+    "official_thumb_bytes": 53294,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_21.jpg",
+    "taco_id": 21,
+    "official_file_name": "batch_1/000043.jpg",
+    "official_original_size": [
+      2049,
+      1537
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47855508711_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "0cc92a83a16974647835c8e2d60aabe420999f4b265f562e5c1ddb691b13e707",
+    "official_thumb_bytes": 57863,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "metal/metal_TACO_24.jpg",
+    "taco_id": 24,
+    "official_file_name": "batch_1/000061.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47855509081_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "ab33e41d633a46e73dc57d6709f3b9b143d32c3b8d61ae66087dca4f451bdc56",
+    "official_thumb_bytes": 44663,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_34.jpg",
+    "taco_id": 34,
+    "official_file_name": "batch_1/000050.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939256875_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "c616be078c0e8cd233d8bc5fb28843d5138278e7a1a96c3a2662ee841999f3fb",
+    "official_thumb_bytes": 48842,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_42.jpg",
+    "taco_id": 42,
+    "official_file_name": "batch_1/000029.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32911404057_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "a3e8f4ae56cbf6315c11bcfc364ffbec8f0b18f39b29f81a80ee482d365d669b",
+    "official_thumb_bytes": 110909,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_44.jpg",
+    "taco_id": 44,
+    "official_file_name": "batch_1/000037.jpg",
+    "official_original_size": [
+      2049,
+      1537
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32911404467_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "6f2413c906704afbf9b2b0f729e297ee2a1d958897a9939c1b68686c8d80b341",
+    "official_thumb_bytes": 73856,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_45.jpg",
+    "taco_id": 45,
+    "official_file_name": "batch_1/000045.jpg",
+    "official_original_size": [
+      2049,
+      1537
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32911404617_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "fa7f359360bc135cd343ee01dfedaffcf3ed88c5e113b35580731dd879a41242",
+    "official_thumb_bytes": 58780,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_55.jpg",
+    "taco_id": 55,
+    "official_file_name": "batch_1/000073.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939264945_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "272ed9af0bcd200d150e4fe39ff610c2b5e80b4f302f805410aa99db5a7ca28e",
+    "official_thumb_bytes": 116468,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_6.jpg",
+    "taco_id": 6,
+    "official_file_name": "batch_1/000055.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47803332212_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "7ee99c5787fa97d8136f42ad29304f4788ffb7fba0be5d3783e1e20d8daba905",
+    "official_thumb_bytes": 43799,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_68.jpg",
+    "taco_id": 68,
+    "official_file_name": "batch_1/000090.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939272735_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "e444202a752ef77c7d77e4ff3f6c7da4cd89f27f253b7110d8c7c9c49b8780bb",
+    "official_thumb_bytes": 36705,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_800.jpg",
+    "taco_id": 800,
+    "official_file_name": "batch_3/IMG_5050.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47803604122_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "804406145b43d6f37f331f6073641c7c3e7cd3729e9b58a1b505afc02fcda5ad",
+    "official_thumb_bytes": 30743,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "metal/metal_TACO_818.jpg",
+    "taco_id": 818,
+    "official_file_name": "batch_3/IMG_4868.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939504865_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "0d832e4149f71db3de441f7d1b5e996ad14c393088790ac26ef374e346bc7abe",
+    "official_thumb_bytes": 22690,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "paper/paper_TACO_1016.jpg",
+    "taco_id": 1016,
+    "official_file_name": "batch_5/000117.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939897105_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "b03deb1dcd88f23afb9c97e7e171aa6572052ac29e10c869c71b6c495eb2d2e4",
+    "official_thumb_bytes": 123695,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_1041.jpg",
+    "taco_id": 1041,
+    "official_file_name": "batch_5/000024.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32912047857_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "61b0d1e16794b881a6662219748a2ef9924d9fdeaf7e996f61f59ffed44526c7",
+    "official_thumb_bytes": 60338,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_1136.jpg",
+    "taco_id": 1136,
+    "official_file_name": "batch_6/000041.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47066791774_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "91f2c3bc9d676a9b1609adc1d1daac82adc41f0f4aaf14ead81a022450f9b6d0",
+    "official_thumb_bytes": 25272,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_1172.jpg",
+    "taco_id": 1172,
+    "official_file_name": "batch_6/000001.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/33978961128_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "cfc28048c29ecfde7fb58ac407d26b7699f5a4499a79aad67b290dc26fc022c1",
+    "official_thumb_bytes": 50837,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_1192.jpg",
+    "taco_id": 1192,
+    "official_file_name": "batch_7/000021.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/40889663323_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "4b1fb34da9995a85b7b4e58a09e609161470192c4a08ebb41a601798e522d7ed",
+    "official_thumb_bytes": 114340,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_139.jpg",
+    "taco_id": 139,
+    "official_file_name": "batch_10/000038.jpg",
+    "official_original_size": [
+      1824,
+      4000
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48694140996_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "7f5cf00dcd202687e324c6e9019f50d5f889ad8129ff777b0863371e62f8cca5",
+    "official_thumb_bytes": 47848,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_1390.jpg",
+    "taco_id": 1390,
+    "official_file_name": "batch_8/000090.jpg",
+    "official_original_size": [
+      2268,
+      4032
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/48421433886_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "3f6eb5aab5a17bdbc6fbee0f0395167f57d1f150b04cfaa365d96b590def33ff",
+    "official_thumb_bytes": 86871,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_59.jpg",
+    "taco_id": 59,
+    "official_file_name": "batch_1/000079.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47803352692_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "be9fcf1e8fae72ae7dbc54124e64e22b9d6ddbb4bd73048e8b3b602aeffd1649",
+    "official_thumb_bytes": 43629,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_754.jpg",
+    "taco_id": 754,
+    "official_file_name": "batch_2/000077.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939449615_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "3d86ea8f36023c4a22612ce239e8607fe7d229ad0ad5cb36446c8b9ba7c8ec5b",
+    "official_thumb_bytes": 68584,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_850.jpg",
+    "taco_id": 850,
+    "official_file_name": "batch_3/IMG_4934.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/33978469938_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "612de3686759ac01c5be28213b03e3f212e9c2af62a6cc268781598d5d4e7862",
+    "official_thumb_bytes": 29691,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "paper/paper_TACO_874.jpg",
+    "taco_id": 874,
+    "official_file_name": "batch_3/IMG_5068.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47855823771_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "d643152d06b29d4ad81347c5d6297596cdc363a4afd7fe53fbfdf60dabd416dd",
+    "official_thumb_bytes": 66810,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_939.jpg",
+    "taco_id": 939,
+    "official_file_name": "batch_4/000071.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/33978806938_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "fb3169acc6eb274a575ae7ed38c491d8aad9e3ea930e72a366ff51336939d226",
+    "official_thumb_bytes": 130292,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "paper/paper_TACO_983.jpg",
+    "taco_id": 983,
+    "official_file_name": "batch_5/000092.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939881055_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "f0d99fdd1cb07811ca6e187c739da6372a9bfc4dc97174dd48103ae2df7c6640",
+    "official_thumb_bytes": 121522,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_1039.jpg",
+    "taco_id": 1039,
+    "official_file_name": "batch_5/000022.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47066721294_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "a9bc6c3461aed3a1acae89af914bc81f5301427d7a64b761c74c5e2a8879a589",
+    "official_thumb_bytes": 97174,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_1131.jpg",
+    "taco_id": 1131,
+    "official_file_name": "batch_6/000047.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47066789274_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "45755f0cb9276dd7faac1d3f8cd4e09aad209f1142605d9f0f6bf9b5817b1341",
+    "official_thumb_bytes": 136204,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_1155.jpg",
+    "taco_id": 1155,
+    "official_file_name": "batch_6/000021.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47804038842_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "2d39a1fbd7844ed80996e501de3fbc60df05e059c861e1179bcea512a3111ac2",
+    "official_thumb_bytes": 15864,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "plastic/plastic_TACO_13.jpg",
+    "taco_id": 13,
+    "official_file_name": "batch_1/000053.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47066067064_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "0b53a7031fcd963ec402d4ab9b8fb2dacb916edf5ab05d7ab92d48f8fc0abcac",
+    "official_thumb_bytes": 53819,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_1307.jpg",
+    "taco_id": 1307,
+    "official_file_name": "batch_8/000007.jpg",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/31761220157_640.jpg",
+    "official_license_field": "CC",
+    "official_thumb_sha256": "ceb7011cfb63b9ea547c85d2f697cb1e0f8dff3bf7f9c925e7e5167417af32e8",
+    "official_thumb_bytes": 72526,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_14.jpg",
+    "taco_id": 14,
+    "official_file_name": "batch_1/000056.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47803337932_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "fc68a4df0dddcb012922e10c7fe0e984f1c26960570d99ce709f31202555d986",
+    "official_thumb_bytes": 43831,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_15.jpg",
+    "taco_id": 15,
+    "official_file_name": "batch_1/000058.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939252345_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "fe71a338eecc822ac7fba654ebc89a3f481686cc4360f54808319b40358e8c41",
+    "official_thumb_bytes": 37615,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_43.jpg",
+    "taco_id": 43,
+    "official_file_name": "batch_1/000035.jpg",
+    "official_original_size": [
+      1537,
+      2049
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939259475_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "88b3815b6b8c39b1faa0aa82119cb1e7229887aa54a6bbc8ac6b7f06354d02cb",
+    "official_thumb_bytes": 54167,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_686.jpg",
+    "taco_id": 686,
+    "official_file_name": "batch_2/000000.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32911550337_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "f0ccc1feca734190ad7a796a85754ec74c95490344e2ea7812e7542e32c06870",
+    "official_thumb_bytes": 124711,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_703.jpg",
+    "taco_id": 703,
+    "official_file_name": "batch_2/000021.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/40889047743_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "78f9395db12d7be8ab703ddb27bde35bcbbadbd5b393b191877bd74518375618",
+    "official_thumb_bytes": 72860,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_73.jpg",
+    "taco_id": 73,
+    "official_file_name": "batch_1/000095.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939275485_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "be873cb0dcf9883feb427fbb40b2dc1f0a7ce2d0a9057fb755c942abe0629222",
+    "official_thumb_bytes": 56165,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_794.jpg",
+    "taco_id": 794,
+    "official_file_name": "batch_3/IMG_5043.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47066317984_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "56abc12fba226d71a61ef5dcd51caa117c097cbab4727ec7b593fa69d54ef029",
+    "official_thumb_bytes": 70909,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "plastic/plastic_TACO_833.jpg",
+    "taco_id": 833,
+    "official_file_name": "batch_3/IMG_4898.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47855798821_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "278e29f03539d7a1fb3a197f4a062f47a18c5bfd9f68dbd286cf71f10ab4e775",
+    "official_thumb_bytes": 118680,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_1115.jpg",
+    "taco_id": 1115,
+    "official_file_name": "batch_6/000063.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/40889616813_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "1888cf7020a20e80948c05d01f662a41d4a894113ab8958850f110e24ed66cbc",
+    "official_thumb_bytes": 70177,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_1135.jpg",
+    "taco_id": 1135,
+    "official_file_name": "batch_6/000042.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47856251511_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "85f404706b477968a2c805b8a821ca4de00652fe3b0e937f817c40daf1cf761c",
+    "official_thumb_bytes": 54064,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_689.jpg",
+    "taco_id": 689,
+    "official_file_name": "batch_2/000005.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32911552327_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "b98f28eea99c343f60a13b7df00dd5d0c75b02312a99cfcdfa7589f14b4da740",
+    "official_thumb_bytes": 56832,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_69.jpg",
+    "taco_id": 69,
+    "official_file_name": "batch_1/000091.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/32911419327_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "2694a6af56e4b769fff6484ab435ec58dda2de3866b2e2a35f72fc433834ea5a",
+    "official_thumb_bytes": 49946,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "trash/trash_TACO_690.jpg",
+    "taco_id": 690,
+    "official_file_name": "batch_2/000006.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939416605_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "1ceb8c0075fe0b30f090b282f754f62cdad4ea5b476183705e5dc90ac2eac605",
+    "official_thumb_bytes": 106977,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_698.jpg",
+    "taco_id": 698,
+    "official_file_name": "batch_2/000016.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47855681931_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "dfb361d61a0b1bdeb0f90de9405531b6a131a587028a6892a8dac2a186ef65db",
+    "official_thumb_bytes": 89589,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_712.jpg",
+    "taco_id": 712,
+    "official_file_name": "batch_2/000032.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/40889052653_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "4c9bca6f86ee16083146588c85c916742de26566cace9b6df77c404be982329a",
+    "official_thumb_bytes": 52289,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_72.jpg",
+    "taco_id": 72,
+    "official_file_name": "batch_1/000094.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/33978225078_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "eb5394dba25a348ed803ea06ec1118050958333cb25f98eb8c670eae5bb843b4",
+    "official_thumb_bytes": 54785,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_747.jpg",
+    "taco_id": 747,
+    "official_file_name": "batch_2/000070.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47855714981_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "17b333300dec82b7f41afad9489a2eb34da9029e8fa3f33282885537f7b7435d",
+    "official_thumb_bytes": 168927,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_763.jpg",
+    "taco_id": 763,
+    "official_file_name": "batch_2/000030.JPG",
+    "official_original_size": [
+      2214,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939452025_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "b4beea83d11c597f8b4df0ed65a094dcb543669f9c43c2b9374e7e54932bac13",
+    "official_thumb_bytes": 73527,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_771.jpg",
+    "taco_id": 771,
+    "official_file_name": "batch_2/000094.JPG",
+    "official_original_size": [
+      3264,
+      2448
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939454525_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "f6eb56acd502a7444cd8ba30b3934869f9fad5def6d65b51f2431fbfaabeedaa",
+    "official_thumb_bytes": 123086,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_79.jpg",
+    "taco_id": 79,
+    "official_file_name": "batch_1/000100.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47803365772_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "b29a6963c75f6331068394b7064e7542a3cfe375e4a07aa5bf9135f329a8f993",
+    "official_thumb_bytes": 56579,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "trash/trash_TACO_792.jpg",
+    "taco_id": 792,
+    "official_file_name": "batch_3/IMG_5041.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/46939492805_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "9b7a9250d60cc211b7371048afdd7b2d539fff80cf8f342dbd271d2c84bf4598",
+    "official_thumb_bytes": 52496,
+    "exact_sha256_match": true
+  },
+  {
+    "source_path": "trash/trash_TACO_815.jpg",
+    "taco_id": 815,
+    "official_file_name": "batch_3/IMG_4860.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/40889150533_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "c5a2a1e6f7404a36a36d2e3f1f7105c5f892abcb1830628a0d3a7f88837cfc5c",
+    "official_thumb_bytes": 46912,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_844.jpg",
+    "taco_id": 844,
+    "official_file_name": "batch_3/IMG_4921.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47066364864_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "236a7ef6c450d278318a2a5bfd9200504d7800bd76e321aa499c5275ec2f987f",
+    "official_thumb_bytes": 133732,
+    "exact_sha256_match": false
+  },
+  {
+    "source_path": "trash/trash_TACO_92.jpg",
+    "taco_id": 92,
+    "official_file_name": "batch_1/000119.JPG",
+    "official_original_size": [
+      2448,
+      3264
+    ],
+    "official_thumbnail_url": "https://img.tacodataset.org/thumb/47803374112_640.jpg",
+    "official_license_field": null,
+    "official_thumb_sha256": "a50080b5d188c3f905e6b2f67bd842d85f683deee62259f64ee80fe75e87f8ab",
+    "official_thumb_bytes": 59256,
+    "exact_sha256_match": true
+  }
+]

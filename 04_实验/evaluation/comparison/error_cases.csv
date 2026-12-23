@@ -1,0 +1,13 @@
+split,path,truth,truth_zh,case_type,baseline_pred,baseline_correct,deep_pred,deep_correct,wide_pred,wide_correct,analysis
+test,test/cardboard/cardboard106.jpg,cardboard,纸板,全部错误;典型混淆:cardboard->paper,paper,0,待测,待测,待测,待测,纸板与纸张颜色、纹理相近，缩略图中瓦楞不明显
+test,test/glass/glass109.jpg,glass,玻璃,全部错误,metal,0,待测,待测,待测,待测,待结合原图人工复核
+test,test/metal/metal131.jpg,metal,金属,全部错误,trash,0,待测,待测,待测,待测,待结合原图人工复核
+test,test/paper/paper1.jpg,paper,纸张,全部错误,glass,0,待测,待测,待测,待测,待结合原图人工复核
+test,test/cardboard/cardboard104.jpg,cardboard,纸板,全部正确,cardboard,1,待测,待测,待测,待测,待结合原图人工复核
+test,test/glass/glass103.jpg,glass,玻璃,全部正确,glass,1,待测,待测,待测,待测,待结合原图人工复核
+test,test/metal/metal104.jpg,metal,金属,全部正确,metal,1,待测,待测,待测,待测,待结合原图人工复核
+test,test/paper/paper104.jpg,paper,纸张,全部正确,paper,1,待测,待测,待测,待测,待结合原图人工复核
+test,test/cardboard/cardboard140.jpg,cardboard,纸板,全部错误;典型混淆:cardboard->paper,paper,0,待测,待测,待测,待测,纸板与纸张颜色、纹理相近，缩略图中瓦楞不明显
+test,test/glass/glass139.jpg,glass,玻璃,全部错误;典型混淆:glass->plastic,plastic,0,待测,待测,待测,待测,玻璃瓶与塑料瓶外形相似、透明材质与反光易混淆
+test,test/metal/metal18.jpg,metal,金属,全部错误;典型混淆:metal->plastic,plastic,0,待测,待测,待测,待测,金属表面反光或包装遮挡导致质感特征丢失
+test,test/trash/trash136.jpg,trash,其他垃圾,全部错误;典型混淆:trash->paper,paper,0,待测,待测,待测,待测,其他垃圾训练样本较少、类内差异大

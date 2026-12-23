@@ -1,0 +1,4 @@
+model,public_total,public_correct,public_accuracy,public_macro_f1,real_total,real_correct,real_accuracy,real_macro_f1,accuracy_drop
+CNN-Base,378,252,0.666667,0.632737,待测,待测,待测,待测,待测
+CNN-Deep,待测,待测,待测,待测,待测,待测,待测,待测,待测
+CNN-Wide,待测,待测,待测,待测,待测,待测,待测,待测,待测

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrashNet 垃圾分类 · 交互式识别与结果展示</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand">
+        <div class="brand-mark">♻</div>
+        <div>
+          <h1>TrashNet 垃圾分类识别与评估展示</h1>
+          <p>成员 D · 统一模型测试 / 真实场景评估 / 错误分析 / 可视化</p>
+        </div>
+      </div>
+      <div id="model-pills" class="pills"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid-2">
+      <article class="card">
+        <div class="card-head">
+          <h2>交互式图片识别</h2>
+          <span class="tag">上传新照片 · 六类得分</span>
+        </div>
+        <div id="dropzone" class="dropzone">
+          <input type="file" id="file-input" accept="image/*" hidden>
+          <div class="drop-icon">⬆</div>
+          <p>点击选择或拖拽图片到这里</p>
+          <small>支持 JPG / PNG / WebP，新照片无真实标签时仅展示预测结果</small>
+        </div>
+        <div id="preview-wrap" class="preview-wrap hidden">
+          <img id="preview" alt="待识别图片">
+          <button type="button" id="change-btn" class="btn-ghost">更换图片</button>
+        </div>
+        <div class="model-tabs" id="predict-tabs"></div>
+        <button type="button" id="predict-btn" class="btn-primary" disabled>开始识别</button>
+        <div id="predict-result" class="predict-result hidden">
+          <div class="predict-summary">
+            <span class="predict-label" id="predict-label">—</span>
+            <span class="predict-conf" id="predict-conf">—</span>
+          </div>
+          <div id="score-bars" class="score-bars"></div>
+          <p id="predict-error" class="error-text hidden"></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>总体成绩概览</h2>
+          <span class="tag">public_v1 · 378 张公开测试</span>
+        </div>
+        <div id="kpi-grid" class="kpi-grid"></div>
+        <h3 class="subhead">三种模型公开准确率</h3>
+        <div id="acc-bars" class="acc-bars"></div>
+        <h3 class="subhead">汇总表（公开 / 实拍）</h3>
+        <div class="table-wrap">
+          <table id="summary-table" class="data-table"></table>
+        </div>
+        <p class="note">未到位的模型权重或实拍验收结果均标为「待测」，不填零分。</p>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>逐类准确率与混淆矩阵</h2>
+        <div class="tab-inline" id="matrix-tabs"></div>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3 class="subhead">六类垃圾识别准确率</h3>
+          <div id="class-bars" class="class-bars"></div>
+        </div>
+        <div>
+          <h3 class="subhead">混淆矩阵（行=真实类别，列=预测类别）</h3>
+          <div id="confusion-wrap" class="table-wrap"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>典型错误与对比案例</h2>
+        <span class="tag" id="case-count">—</span>
+      </div>
+      <div id="case-grid" class="case-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>数据来源：TrashNet 公开图片（B 的 public_v1，2521 张，SHA-256 清单核对）</span>
+    <span>本地服务：http://127.0.0.1:5000/ · 所有结果由 03_代码/evaluate.py 与 visualization.py 生成</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

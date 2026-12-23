@@ -1,71 +1,74 @@
 {
+  "model": "baseline",
+  "split": "test",
+  "dataset_version": "public_v1",
   "total": 378,
-  "correct": 252,
-  "errors": 126,
-  "accuracy": 0.666667,
-  "macro_precision": 0.668175,
-  "macro_recall": 0.624533,
-  "macro_f1": 0.632737,
+  "correct": 266,
+  "errors": 112,
+  "accuracy": 0.703704,
+  "macro_precision": 0.687125,
+  "macro_recall": 0.667711,
+  "macro_f1": 0.66574,
   "per_class": {
     "cardboard": {
       "name_zh": "纸板",
       "support": 61,
-      "predicted": 33,
-      "correct": 33,
-      "accuracy": 0.5409836065573771,
-      "precision": 1.0,
-      "recall": 0.540984,
-      "f1": 0.702128
+      "predicted": 81,
+      "correct": 61,
+      "accuracy": 1.0,
+      "precision": 0.753086,
+      "recall": 1.0,
+      "f1": 0.859155
     },
     "glass": {
       "name_zh": "玻璃",
       "support": 74,
-      "predicted": 74,
-      "correct": 41,
-      "accuracy": 0.5540540540540541,
-      "precision": 0.554054,
-      "recall": 0.554054,
-      "f1": 0.554054
+      "predicted": 60,
+      "correct": 35,
+      "accuracy": 0.472973,
+      "precision": 0.583333,
+      "recall": 0.472973,
+      "f1": 0.522388
     },
     "metal": {
       "name_zh": "金属",
       "support": 62,
-      "predicted": 78,
-      "correct": 39,
-      "accuracy": 0.6290322580645161,
-      "precision": 0.5,
-      "recall": 0.629032,
-      "f1": 0.557143
+      "predicted": 71,
+      "correct": 41,
+      "accuracy": 0.66129,
+      "precision": 0.577465,
+      "recall": 0.66129,
+      "f1": 0.616541
     },
     "paper": {
       "name_zh": "纸张",
       "support": 89,
-      "predicted": 97,
-      "correct": 74,
-      "accuracy": 0.8314606741573034,
-      "precision": 0.762887,
-      "recall": 0.831461,
-      "f1": 0.795699
+      "predicted": 80,
+      "correct": 65,
+      "accuracy": 0.730337,
+      "precision": 0.8125,
+      "recall": 0.730337,
+      "f1": 0.769231
     },
     "plastic": {
       "name_zh": "塑料",
       "support": 72,
-      "predicted": 79,
+      "predicted": 75,
       "correct": 57,
-      "accuracy": 0.7916666666666666,
-      "precision": 0.721519,
+      "accuracy": 0.791667,
+      "precision": 0.76,
       "recall": 0.791667,
-      "f1": 0.754967
+      "f1": 0.77551
     },
     "trash": {
       "name_zh": "其他垃圾",
       "support": 20,
-      "predicted": 17,
-      "correct": 8,
-      "accuracy": 0.4,
-      "precision": 0.470588,
-      "recall": 0.4,
-      "f1": 0.432432
+      "predicted": 11,
+      "correct": 7,
+      "accuracy": 0.35,
+      "precision": 0.636364,
+      "recall": 0.35,
+      "f1": 0.451613
     }
   },
   "classes": [
@@ -78,78 +81,57 @@
   ],
   "confusion_matrix": [
     [
-      33,
-      7,
-      9,
-      6,
+      61,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
       3,
+      35,
+      18,
+      5,
+      10,
       3
     ],
     [
-      0,
-      41,
-      14,
       4,
       12,
-      3
-    ],
-    [
-      0,
-      15,
-      39,
-      4,
+      41,
+      2,
       3,
-      1
+      0
     ],
     [
-      0,
-      4,
+      10,
+      3,
       8,
-      74,
+      65,
       2,
       1
+    ],
+    [
+      3,
+      6,
+      2,
+      4,
+      57,
+      0
     ],
     [
       0,
       4,
-      3,
-      7,
-      57,
-      1
-    ],
-    [
-      0,
-      3,
-      5,
       2,
-      2,
-      8
+      4,
+      3,
+      7
     ]
   ],
-  "model": "baseline",
-  "split": "test",
-  "checkpoint": "04_实验/baseline/model.pt",
-  "checkpoint_sha256": "8538a82d81bd8281b2cdeeb50cb03b49cda311c89bc3410a13d79dd63ee34f64",
-  "data_root": "02_数据/正式版",
+  "source": "E 同条件三模型公开测试参考复算（public_v1_test_e_reference.json）",
+  "checkpoint": "04_实验\\base\\model.pt",
+  "checkpoint_sha256": "841d92afeacb4f7db4e94723a9c0417744e686628a5d3b8f6fcd5de2b32d926a",
   "manifest": "02_数据/清单/public_v1.txt",
-  "manifest_sha256": "b8b211c92bc473ac2791c3eb71bdc63ac13d882da0d07b45c16c8358ee0b89fe",
-  "device": "cuda",
-  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
-  "torch_version": "2.6.0+cu124",
-  "code_commit": "b250fc3",
-  "input_shape": [
-    3,
-    128,
-    128
-  ],
-  "mean": [
-    0.5,
-    0.5,
-    0.5
-  ],
-  "std": [
-    0.5,
-    0.5,
-    0.5
-  ]
+  "manifest_sha256": "b8b211c92bc473ac2791c3eb71bdc63ac13d882da0d07b45c16c8358ee0b89fe"
 }

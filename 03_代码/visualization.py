@@ -275,7 +275,11 @@ def plot_error_cases(cases: list[dict]):
     for ax in axes[len(selected):]:
         ax.axis("off")
     fig.suptitle("典型识别案例展示（对=正确，错=错误）", fontsize=14, fontweight="bold")
-    fig.tight_layout(rect=(0, 0, 1, 0.95))
+    fig.text(0.5, 0.01,
+             "逐图结果来自 C 的 baseline 权重；Deep/Wide 逐图预测待 E 的 .pt 权重共享后自动补全，"
+             "三模型总体指标与混淆矩阵已完成",
+             ha="center", fontsize=8.5, color="#666666")
+    fig.tight_layout(rect=(0, 0.04, 1, 0.95))
     fig.savefig(out)
     plt.close(fig)
 

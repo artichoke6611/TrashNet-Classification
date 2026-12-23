@@ -42,6 +42,8 @@ from data import (  # noqa: E402
 
 EVAL_DIR = ROOT / "04_实验" / "evaluation"
 COMPARISON_DIR = EVAL_DIR / "comparison"
+E_COMPARISON_DIR = ROOT / "04_实验" / "comparison"
+E_REFERENCE_JSON = E_COMPARISON_DIR / "public_v1_test_e_reference.json"
 MANIFEST_PATH = ROOT / "02_数据" / "清单" / "public_v1.txt"
 DEFAULT_DATA_ROOT = ROOT / "02_数据" / "正式版"
 
@@ -76,8 +78,10 @@ def checkpoint_for(model: str, override: Path | None = None) -> Path | None:
     if override is not None:
         return override if override.is_file() else None
     candidates = {
-        "baseline": [ROOT / "04_实验" / "baseline" / "model.pt",
-                     ROOT / "04_实验" / "base" / "model.pt"],
+        # E 的 base 与 deep/wide 在同设备、同轮数下训练，三模型对比优先使用它；
+        # 没有时退回 C 的 baseline 权重（训练条件不同，报告中单独说明）。
+        "baseline": [ROOT / "04_实验" / "base" / "model.pt",
+                     ROOT / "04_实验" / "baseline" / "model.pt"],
         "deep": [ROOT / "04_实验" / "deep" / "model.pt"],
         "wide": [ROOT / "04_实验" / "wide" / "model.pt"],
     }[model]
@@ -88,47 +92,76 @@ def checkpoint_for(model: str, override: Path | None = None) -> Path | None:
 
 
 def load_any_model(path: Path, device: torch.device) -> torch.nn.Module:
-    """Load C's baseline checkpoint; also accepts E's Deep/Wide checkpoints."""
-    checkpoint = torch.load(path, map_location=device, weights_only=True)
-    if not isinstance(checkpoint, dict) or "state_dict" not in checkpoint:
-        raise ValueError(f"权重文件缺少 state_dict：{path}")
-    state_dict = checkpoint["state_dict"]
-    model_name = str(checkpoint.get("model_name", checkpoint.get("model", "TrashNetCNN")))
-    model_config = checkpoint.get("model_config", checkpoint.get("model_kwargs", {}))
+    """统一加载 C/E 的三种 checkpoint，并校验类别/尺寸/标准化契约。"""
+    from predict import load_model
+    return load_model(path, device)
 
-    # C 的 baseline 使用 predict.load_model，自动校验类别/尺寸/标准化契约。
-    if model_name == "TrashNetCNN" or checkpoint.get("version") == "baseline":
-        from predict import load_model
-        return load_model(path, device)
 
-    # E 的 Deep / Wide：优先使用其自带的模型定义，否则按 checkpoint 配置尝试。
-    model_file = checkpoint.get("model_file")
-    if model_file:
-        module_name = Path(model_file).stem
-        if module_name not in sys.modules:
-            sys.path.insert(0, str(CODE_DIR))
-            __import__(module_name)
-        mod = sys.modules[module_name]
-        builder = getattr(mod, "build_model", None)
-        net = builder(**model_config) if callable(builder) else getattr(mod, model_name)(**model_config)
-    else:
-        for candidate in ("deep_cnn", "wide_cnn", "model"):
-            try:
-                mod = __import__(candidate)
-            except ImportError:
-                continue
-            cls = getattr(mod, model_name, None)
-            if cls is not None:
-                net = cls(**model_config)
-                break
-        else:
-            raise ValueError(
-                f"无法从 {path} 识别 E 的模型结构；请让 E 在 checkpoint 中写入 "
-                "model_name / model_config / model_file"
-            )
-    net.load_state_dict(state_dict, strict=True)
-    net.to(device).eval()
-    return net
+def import_e_reference(force: bool = False) -> dict:
+    """把 E 的同条件三模型公开测试复算结果转成 D 的 metrics.json 格式。
+
+    E 的 .pt 权重按约定不入 Git；这份参考结果包含逐类 P/R/F1 与混淆矩阵，
+    可支撑 D 的三模型公开集汇总、混淆矩阵与对比图。每条记录都带 source 与
+    checkpoint_sha256 字段，便于核对来源，不冒充 D 的逐图预测。
+    """
+    if not E_REFERENCE_JSON.is_file():
+        return {}
+    payload = json.loads(E_REFERENCE_JSON.read_text(encoding="utf-8"))
+    name_map = {"base": "baseline", "deep": "deep", "wide": "wide"}
+    result = {}
+    for item in payload.get("models", []):
+        key = name_map.get(item["model"])
+        if key is None:
+            continue
+        confusion = item["confusion_matrix"]
+        per_class = {}
+        for i, name in enumerate(CLASSES):
+            tp = confusion[i][i]
+            support = sum(confusion[i])
+            predicted = sum(confusion[r][i] for r in range(len(CLASSES)))
+            src = item["per_class"].get(name, {})
+            per_class[name] = {
+                "name_zh": CLASS_NAMES_ZH[name],
+                "support": support,
+                "predicted": predicted,
+                "correct": tp,
+                "accuracy": round(tp / support, 6) if support else 0.0,
+                "precision": round(float(src.get("precision", 0.0)), 6),
+                "recall": round(float(src.get("recall", 0.0)), 6),
+                "f1": round(float(src.get("f1", 0.0)), 6),
+            }
+        metrics = {
+            "model": key,
+            "split": "test",
+            "dataset_version": "public_v1",
+            "total": int(item["total"]),
+            "correct": int(item["correct"]),
+            "errors": int(item["total"]) - int(item["correct"]),
+            "accuracy": round(float(item["accuracy"]), 6),
+            "macro_precision": round(sum(v["precision"] for v in per_class.values()) / len(CLASSES), 6),
+            "macro_recall": round(sum(v["recall"] for v in per_class.values()) / len(CLASSES), 6),
+            "macro_f1": round(float(item["macro_f1"]), 6),
+            "per_class": per_class,
+            "classes": list(CLASSES),
+            "confusion_matrix": confusion,
+            "source": "E 同条件三模型公开测试参考复算（public_v1_test_e_reference.json）",
+            "checkpoint": item.get("checkpoint"),
+            "checkpoint_sha256": item.get("checkpoint_sha256"),
+            "manifest": MANIFEST_PATH.relative_to(ROOT).as_posix(),
+            "manifest_sha256": sha256_file(MANIFEST_PATH),
+        }
+        result[key] = metrics
+        out_dir = EVAL_DIR / key
+        out_dir.mkdir(parents=True, exist_ok=True)
+        target = out_dir / "metrics.json"
+        if force or not target.is_file():
+            target.write_text(json.dumps(metrics, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (COMPARISON_DIR / "e_reference_metrics.json").write_text(
+        json.dumps({"note": "E 同条件公开测试参考结果（用于三模型对比，非逐图预测）",
+                    "models": result}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    return result
 
 
 def read_manifest(path: Path) -> dict[str, str]:
@@ -293,6 +326,10 @@ def evaluate_model(model: str, split: str, args) -> dict | None:
         "std": list(IMAGE_STD),
     })
     out_dir = EVAL_DIR / model
+    # C 的 baseline 权重训练条件（GPU 20 轮）与 E 的 base/deep/wide（CPU 30 轮）不同，
+    # 单独归档，避免把不同条件的 Base 混入三模型同条件对比表。
+    if model == "baseline" and ckpt.parent.name == "baseline":
+        out_dir = out_dir / "c_baseline_run"
     out_dir.mkdir(parents=True, exist_ok=True)
     suffix = "" if split == "test" else "_real"
     write_predictions(rows, out_dir / f"predictions{suffix}.csv")
@@ -307,6 +344,8 @@ def evaluate_model(model: str, split: str, args) -> dict | None:
 def update_comparison():
     """汇总三模型两套成绩，生成 summary.csv 与 error_cases.csv（缺失标待测）。"""
     COMPARISON_DIR.mkdir(parents=True, exist_ok=True)
+    # 权重未在本机共享时，用 E 的同条件复算结果补齐三模型公开集指标与混淆矩阵。
+    import_e_reference()
     fieldnames = ["model", "public_total", "public_correct", "public_accuracy",
                   "public_macro_f1", "real_total", "real_correct", "real_accuracy",
                   "real_macro_f1", "accuracy_drop"]
@@ -336,14 +375,24 @@ def update_comparison():
         writer.writerows(summary_rows)
 
     # 读取已完成的逐张预测，挑选有代表性的案例。
+    # C 正式 baseline 的逐图记录单独保存在 baseline/c_baseline_run/，同样纳入筛选。
     preds = {}
+    prediction_paths = {
+        "baseline": [EVAL_DIR / "baseline" / "predictions.csv",
+                     EVAL_DIR / "baseline" / "c_baseline_run" / "predictions.csv"],
+        "deep": [EVAL_DIR / "deep" / "predictions.csv"],
+        "wide": [EVAL_DIR / "wide" / "predictions.csv"],
+    }
     for model in MODEL_ORDER:
         for split in SPLIT_ORDER:
             suffix = "" if split == "test" else "_real"
-            path = EVAL_DIR / model / f"predictions{suffix}.csv"
-            if path.is_file():
-                with path.open("r", encoding="utf-8", newline="") as handle:
-                    preds[(model, split)] = {r["path"]: r for r in csv.DictReader(handle)}
+            candidates = ([EVAL_DIR / model / f"predictions{suffix}.csv"]
+                          if split == "real_test" else prediction_paths[model])
+            for path in candidates:
+                if path.is_file():
+                    with path.open("r", encoding="utf-8", newline="") as handle:
+                        preds[(model, split)] = {r["path"]: r for r in csv.DictReader(handle)}
+                    break
 
     case_rows = []
     splits = sorted({s for _, s in preds})
@@ -446,8 +495,13 @@ def main():
     parser.add_argument("--model-path", type=Path, default=None)
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--device", default="auto")
+    parser.add_argument("--import-e-reference", action="store_true",
+                        help="用 E 的同条件复算结果刷新三模型公开集 metrics.json")
     args = parser.parse_args()
     args.all = args.all or args.compare
+    if args.import_e_reference:
+        imported = import_e_reference(force=True)
+        print(f"已从 E 的参考结果导入 {len(imported)} 个模型的公开测试指标与混淆矩阵")
 
     models = MODEL_ORDER if args.all else (ALIASES.get(args.model.lower().replace("_", "-"), args.model),)
     splits = SPLIT_ORDER if (args.all or args.split == "both") else (args.split,)

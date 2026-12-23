@@ -1,0 +1,4 @@
+model,conv_layers,conv_blocks,stages,channels,stage_output_shapes,conv_parameters,batch_norm_parameters,linear_parameters,trainable_parameters,total_parameters,non_trainable_buffer_elements
+base,4,4,32;64;128;256,"[32, 64, 128, 256]",32×64×64;64×32×32;128×16×16;256×8×8,387936,960,1542,390438,390438,964
+deep,6,4,32;64->64;128->128;256,"[32, 64, 128, 256]",32×64×64;64×32×32;128×16×16;256×8×8,572256,1344,1542,575142,575142,1350
+wide,4,4,64;128;256;512,"[64, 128, 256, 512]",64×64×64;128×32×32;256×16×16;512×8×8,1550016,1920,3078,1555014,1555014,1924

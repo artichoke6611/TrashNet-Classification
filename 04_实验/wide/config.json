@@ -1,0 +1,117 @@
+{
+  "version": "wide",
+  "model_type": "wide",
+  "smoke": false,
+  "epochs": 30,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "seed": 42,
+  "device": "cpu",
+  "device_name": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "num_workers": 0,
+  "channels_last": true,
+  "model": {
+    "name": "WideCNN",
+    "type": "wide",
+    "conv_blocks": 4,
+    "conv_layers": 4,
+    "channels": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "stages": [
+      [
+        64
+      ],
+      [
+        128
+      ],
+      [
+        256
+      ],
+      [
+        512
+      ]
+    ],
+    "trainable_parameters": 1555014
+  },
+  "data": {
+    "root": "02_数据\\正式版",
+    "version": "public_v1",
+    "manifest": "02_数据/清单/public_v1.txt",
+    "manifest_sha256": "b8b211c92bc473ac2791c3eb71bdc63ac13d882da0d07b45c16c8358ee0b89fe",
+    "full_counts": {
+      "train": 1765,
+      "val": 378,
+      "train_by_class": {
+        "cardboard": 282,
+        "glass": 349,
+        "metal": 286,
+        "paper": 416,
+        "plastic": 336,
+        "trash": 96
+      },
+      "val_by_class": {
+        "cardboard": 60,
+        "glass": 75,
+        "metal": 61,
+        "paper": 89,
+        "plastic": 72,
+        "trash": 21
+      }
+    },
+    "used_train": 1765,
+    "used_val": 378,
+    "read_test": false
+  },
+  "preprocessing": {
+    "version": "public_v1",
+    "input_shape": [
+      3,
+      128,
+      128
+    ],
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "pad_rgb": [
+      128,
+      128,
+      128
+    ],
+    "train_rotation_degrees": [
+      -15,
+      15
+    ],
+    "train_brightness_factor": [
+      0.7,
+      1.3
+    ]
+  },
+  "versions": {
+    "python": "3.12.14",
+    "torch": "2.14.0+cpu",
+    "torchvision": "0.29.0+cpu",
+    "Pillow": "12.3.0",
+    "numpy": "2.5.3"
+  },
+  "code_commit": null,
+  "result": {
+    "best_epoch": 27,
+    "best_val_accuracy": 0.746031746031746,
+    "best_val_loss": 0.6718614309553116,
+    "history": "history.csv",
+    "checkpoint": "model.pt"
+  }
+}

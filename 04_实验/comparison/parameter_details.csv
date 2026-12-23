@@ -1,0 +1,47 @@
+model,stage,order,module_name,module_type,operation,output_shape,trainable_parameters,buffer_elements
+base,阶段 1,1,blocks.0.0,Conv2d,Conv3×3(3→32),32×128×128,864,0
+base,阶段 1,2,blocks.0.1,BatchNorm2d,BatchNorm2d(32),32×128×128,64,65
+base,阶段 1,3,blocks.0.3,MaxPool2d,MaxPool2 stride 2,32×64×64,0,0
+base,阶段 2,4,blocks.1.0,Conv2d,Conv3×3(32→64),64×64×64,18432,0
+base,阶段 2,5,blocks.1.1,BatchNorm2d,BatchNorm2d(64),64×64×64,128,129
+base,阶段 2,6,blocks.1.3,MaxPool2d,MaxPool2 stride 2,64×32×32,0,0
+base,阶段 3,7,blocks.2.0,Conv2d,Conv3×3(64→128),128×32×32,73728,0
+base,阶段 3,8,blocks.2.1,BatchNorm2d,BatchNorm2d(128),128×32×32,256,257
+base,阶段 3,9,blocks.2.3,MaxPool2d,MaxPool2 stride 2,128×16×16,0,0
+base,阶段 4,10,blocks.3.0,Conv2d,Conv3×3(128→256),256×16×16,294912,0
+base,阶段 4,11,blocks.3.1,BatchNorm2d,BatchNorm2d(256),256×16×16,512,513
+base,阶段 4,12,blocks.3.3,MaxPool2d,MaxPool2 stride 2,256×8×8,0,0
+base,全局平均池化,13,pool,AdaptiveAvgPool2d,"AdaptiveAvgPool(1, 1)",256×1×1,0,0
+base,分类头,14,classifier,Linear,Linear(256→6),6,1542,0
+deep,阶段 1,1,stages.0.0,Conv2d,Conv3×3(3→32),32×128×128,864,0
+deep,阶段 1,2,stages.0.1,BatchNorm2d,BatchNorm2d(32),32×128×128,64,65
+deep,阶段 1,3,stages.0.3,MaxPool2d,MaxPool2 stride 2,32×64×64,0,0
+deep,阶段 2,4,stages.1.0,Conv2d,Conv3×3(32→64),64×64×64,18432,0
+deep,阶段 2,5,stages.1.1,BatchNorm2d,BatchNorm2d(64),64×64×64,128,129
+deep,阶段 2,6,stages.1.3,Conv2d,Conv3×3(64→64),64×64×64,36864,0
+deep,阶段 2,7,stages.1.4,BatchNorm2d,BatchNorm2d(64),64×64×64,128,129
+deep,阶段 2,8,stages.1.6,MaxPool2d,MaxPool2 stride 2,64×32×32,0,0
+deep,阶段 3,9,stages.2.0,Conv2d,Conv3×3(64→128),128×32×32,73728,0
+deep,阶段 3,10,stages.2.1,BatchNorm2d,BatchNorm2d(128),128×32×32,256,257
+deep,阶段 3,11,stages.2.3,Conv2d,Conv3×3(128→128),128×32×32,147456,0
+deep,阶段 3,12,stages.2.4,BatchNorm2d,BatchNorm2d(128),128×32×32,256,257
+deep,阶段 3,13,stages.2.6,MaxPool2d,MaxPool2 stride 2,128×16×16,0,0
+deep,阶段 4,14,stages.3.0,Conv2d,Conv3×3(128→256),256×16×16,294912,0
+deep,阶段 4,15,stages.3.1,BatchNorm2d,BatchNorm2d(256),256×16×16,512,513
+deep,阶段 4,16,stages.3.3,MaxPool2d,MaxPool2 stride 2,256×8×8,0,0
+deep,全局平均池化,17,pool,AdaptiveAvgPool2d,"AdaptiveAvgPool(1, 1)",256×1×1,0,0
+deep,分类头,18,classifier,Linear,Linear(256→6),6,1542,0
+wide,阶段 1,1,stages.0.0,Conv2d,Conv3×3(3→64),64×128×128,1728,0
+wide,阶段 1,2,stages.0.1,BatchNorm2d,BatchNorm2d(64),64×128×128,128,129
+wide,阶段 1,3,stages.0.3,MaxPool2d,MaxPool2 stride 2,64×64×64,0,0
+wide,阶段 2,4,stages.1.0,Conv2d,Conv3×3(64→128),128×64×64,73728,0
+wide,阶段 2,5,stages.1.1,BatchNorm2d,BatchNorm2d(128),128×64×64,256,257
+wide,阶段 2,6,stages.1.3,MaxPool2d,MaxPool2 stride 2,128×32×32,0,0
+wide,阶段 3,7,stages.2.0,Conv2d,Conv3×3(128→256),256×32×32,294912,0
+wide,阶段 3,8,stages.2.1,BatchNorm2d,BatchNorm2d(256),256×32×32,512,513
+wide,阶段 3,9,stages.2.3,MaxPool2d,MaxPool2 stride 2,256×16×16,0,0
+wide,阶段 4,10,stages.3.0,Conv2d,Conv3×3(256→512),512×16×16,1179648,0
+wide,阶段 4,11,stages.3.1,BatchNorm2d,BatchNorm2d(512),512×16×16,1024,1025
+wide,阶段 4,12,stages.3.3,MaxPool2d,MaxPool2 stride 2,512×8×8,0,0
+wide,全局平均池化,13,pool,AdaptiveAvgPool2d,"AdaptiveAvgPool(1, 1)",512×1×1,0,0
+wide,分类头,14,classifier,Linear,Linear(512→6),6,3078,0

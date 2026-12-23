@@ -1,6 +1,8 @@
-"""在 public_v1 的 train/val 上训练 C 的自建 CNN。
+"""在 public_v1 的 train/val 上训练 Base、Deep、Wide 自建 CNN。
 
 不会读取 test；最终公开考试由 D 的 evaluate.py 执行。
+``--model base|deep|wide`` 为三模型统一实验入口；不传 ``--model`` 时保留
+C 原来的 ``--version baseline|improved`` 兼容行为。
 """
 from __future__ import annotations
 
@@ -37,6 +39,7 @@ from data import (
     build_dataset,
 )
 from model import TrashNetCNN, trainable_parameter_count
+from models import MODEL_NAMES, build_model, model_spec
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -82,6 +85,9 @@ def sha256_file(path: Path) -> str:
 
 
 def code_commit() -> str | None:
+    # 成员约定在获得允许前不执行任何 Git 命令；需要时可显式关闭。
+    if os.environ.get("TRASHNET_DISABLE_GIT") == "1":
+        return None
     try:
         result = subprocess.run(
             ["git", "rev-parse", "--short", "HEAD"],
@@ -119,9 +125,11 @@ def make_loader(
     seed: int,
     num_workers: int,
     pin_memory: bool,
+    generator: torch.Generator | None = None,
 ) -> DataLoader:
-    generator = torch.Generator()
-    generator.manual_seed(seed)
+    if generator is None:
+        generator = torch.Generator()
+        generator.manual_seed(seed)
     return DataLoader(
         dataset,
         batch_size=batch_size,
@@ -140,6 +148,7 @@ def run_epoch(
     criterion: nn.Module,
     device: torch.device,
     optimizer: torch.optim.Optimizer | None = None,
+    channels_last: bool = False,
 ) -> Tuple[float, int, int]:
     training = optimizer is not None
     model.train(training)
@@ -151,6 +160,8 @@ def run_epoch(
         for images, labels in loader:
             images = images.to(device, non_blocking=pin_memory_for(device))
             labels = labels.to(device, non_blocking=pin_memory_for(device))
+            if channels_last:
+                images = images.contiguous(memory_format=torch.channels_last)
             if training:
                 optimizer.zero_grad(set_to_none=True)
             logits = model(images)
@@ -186,10 +197,98 @@ def prepare_output_dir(path: Path) -> None:
     path.mkdir(parents=True, exist_ok=True)
 
 
+def get_rng_state() -> dict:
+    return {
+        "python": random.getstate(),
+        "numpy": np.random.get_state(),
+        "torch": torch.get_rng_state(),
+        "cuda": torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None,
+    }
+
+
+def set_rng_state(state: dict) -> None:
+    random.setstate(state["python"])
+    np.random.set_state(state["numpy"])
+    torch.set_rng_state(state["torch"])
+    if state.get("cuda") is not None and torch.cuda.is_available():
+        torch.cuda.set_rng_state_all(state["cuda"])
+
+
+def write_history(path: Path, rows: list[dict]) -> None:
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=HISTORY_FIELDS)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def write_artifacts(
+    output_dir: Path,
+    *,
+    experiment: str,
+    spec: dict,
+    model_type: str,
+    best_state: dict,
+    best_epoch: int,
+    best_accuracy: float,
+    best_loss: float,
+    config: dict,
+    manifest_sha256: str,
+) -> None:
+    """保存当前最佳权重和配置；每轮刷新，切换/中断后仍可拿到可用模型。"""
+    config["result"] = {
+        "best_epoch": best_epoch,
+        "best_val_accuracy": best_accuracy,
+        "best_val_loss": best_loss,
+        "history": "history.csv",
+        "checkpoint": "model.pt",
+    }
+    checkpoint = {
+        "format_version": 1,
+        "version": experiment,
+        "model_name": spec["model_name"],
+        "model_type": model_type,
+        "model_config": {
+            "num_classes": len(CLASSES),
+            "model_type": model_type,
+            "stages": spec["stages"],
+            "conv_layers": spec["conv_layers"],
+            **({"base_channels": 32} if model_type == "base" else {}),
+        },
+        "state_dict": best_state,
+        "classes": list(CLASSES),
+        "image_size": list(IMAGE_SIZE),
+        "num_channels": NUM_CHANNELS,
+        "mean": list(IMAGE_MEAN),
+        "std": list(IMAGE_STD),
+        "preprocessing_version": "public_v1",
+        "manifest": MANIFEST_RELATIVE,
+        "manifest_sha256": manifest_sha256,
+        "best_epoch": best_epoch,
+        "best_val_accuracy": best_accuracy,
+        "best_val_loss": best_loss,
+        "config": config,
+    }
+    torch.save(checkpoint, output_dir / "model.pt")
+    (output_dir / "config.json").write_text(
+        json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--version", choices=("baseline", "improved"), default="baseline")
-    parser.add_argument("--epochs", type=int, default=None, help="默认 smoke=1、正式=20")
+    parser.add_argument(
+        "--model",
+        choices=MODEL_NAMES,
+        default=None,
+        help="统一三模型入口；省略时沿用 --version baseline|improved",
+    )
+    parser.add_argument(
+        "--epochs",
+        type=int,
+        default=None,
+        help="默认 smoke=1；--model 模式正式 30，旧 --version 模式正式 20",
+    )
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--lr", type=float, default=0.001)
     parser.add_argument("--seed", type=int, default=42)
@@ -197,13 +296,31 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--output-root", type=Path, default=PROJECT_ROOT / "04_实验")
     parser.add_argument("--num-workers", type=int, default=0)
     parser.add_argument("--device", default="auto")
+    parser.add_argument(
+        "--channels-last",
+        action="store_true",
+        help="使用 channels_last 内存格式以提升卷积吞吐；三模型须统一",
+    )
+    parser.add_argument(
+        "--resume",
+        action="store_true",
+        help="从输出目录的 resume.pt 继续上次未完成的轮次",
+    )
     parser.add_argument("--smoke", action="store_true", help="每类8张训练、4张验证，仅跑1轮")
     return parser
 
 
 def main() -> None:
     args = build_parser().parse_args()
-    epochs = args.epochs if args.epochs is not None else (1 if args.smoke else 20)
+    unified = args.model is not None
+    experiment = args.model if unified else args.version
+    model_type = args.model if unified else "base"
+    if args.epochs is not None:
+        epochs = args.epochs
+    elif args.smoke:
+        epochs = 1
+    else:
+        epochs = 30 if unified else 20
     if epochs < 1 or args.batch_size < 1 or args.lr <= 0 or args.num_workers < 0:
         raise ValueError("epochs、batch_size、lr、num_workers 参数不合法")
     if not MANIFEST_PATH.is_file():
@@ -211,8 +328,15 @@ def main() -> None:
 
     seed_everything(args.seed)
     device = resolve_device(args.device)
-    output_dir = args.output_root / ("smoke" if args.smoke else args.version)
-    prepare_output_dir(output_dir)
+    if args.smoke:
+        output_dir = args.output_root / (f"smoke_{experiment}" if unified else "smoke")
+    else:
+        output_dir = args.output_root / experiment
+    if args.resume:
+        if not output_dir.is_dir():
+            raise FileNotFoundError(f"续跑目录不存在：{output_dir}")
+    else:
+        prepare_output_dir(output_dir)
 
     train_dataset = build_dataset(args.data_root, "train")
     val_dataset = build_dataset(args.data_root, "val")
@@ -227,6 +351,10 @@ def main() -> None:
         val_dataset = stratified_subset(val_dataset, per_class=4)
 
     pin_memory = device.type == "cuda"
+    train_generator = torch.Generator()
+    train_generator.manual_seed(args.seed)
+    val_generator = torch.Generator()
+    val_generator.manual_seed(args.seed)
     train_loader = make_loader(
         train_dataset,
         batch_size=args.batch_size,
@@ -234,6 +362,7 @@ def main() -> None:
         seed=args.seed,
         num_workers=args.num_workers,
         pin_memory=pin_memory,
+        generator=train_generator,
     )
     val_loader = make_loader(
         val_dataset,
@@ -242,15 +371,23 @@ def main() -> None:
         seed=args.seed,
         num_workers=args.num_workers,
         pin_memory=pin_memory,
+        generator=val_generator,
     )
 
-    model = TrashNetCNN(num_classes=len(CLASSES), base_channels=32).to(device)
+    spec = model_spec(model_type, num_classes=len(CLASSES))
+    if unified:
+        model = build_model(model_type, num_classes=len(CLASSES)).to(device)
+    else:
+        model = TrashNetCNN(num_classes=len(CLASSES), base_channels=32).to(device)
+    if args.channels_last:
+        model = model.to(memory_format=torch.channels_last)
     criterion = nn.CrossEntropyLoss()
     optimizer = torch.optim.Adam(model.parameters(), lr=args.lr)
     manifest_sha256 = sha256_file(MANIFEST_PATH)
 
     config = {
-        "version": args.version,
+        "version": experiment,
+        "model_type": model_type,
         "smoke": args.smoke,
         "epochs": epochs,
         "batch_size": args.batch_size,
@@ -261,10 +398,14 @@ def main() -> None:
         "device": str(device),
         "device_name": torch.cuda.get_device_name(device) if device.type == "cuda" else platform.processor(),
         "num_workers": args.num_workers,
+        "channels_last": bool(args.channels_last),
         "model": {
-            "name": "TrashNetCNN",
-            "conv_blocks": 4,
-            "channels": list(model.channels),
+            "name": spec["model_name"],
+            "type": model_type,
+            "conv_blocks": spec["conv_blocks"],
+            "conv_layers": spec["conv_layers"],
+            "channels": spec["channels"],
+            "stages": spec["stages"],
             "trainable_parameters": trainable_parameter_count(model),
         },
         "data": {
@@ -296,26 +437,76 @@ def main() -> None:
         "code_commit": code_commit(),
     }
 
-    print(
-        f"train={len(train_dataset)} val={len(val_dataset)} epochs={epochs} "
-        f"batch={args.batch_size} device={device}",
-        flush=True,
-    )
+    signature = {
+        "experiment": experiment,
+        "model_type": model_type,
+        "epochs": epochs,
+        "batch_size": args.batch_size,
+        "learning_rate": args.lr,
+        "seed": args.seed,
+        "smoke": args.smoke,
+        "channels_last": bool(args.channels_last),
+        "num_workers": args.num_workers,
+        "device": str(device),
+        "data_root": str(args.data_root),
+        "manifest_sha256": manifest_sha256,
+    }
     history_path = output_dir / "history.csv"
+    resume_path = output_dir / "resume.pt"
     best_accuracy = -1.0
     best_loss = float("inf")
     best_epoch = 0
     best_state = None
+    history_rows: list[dict] = []
+    start_epoch = 1
 
-    with history_path.open("w", encoding="utf-8", newline="") as handle:
+    if args.resume:
+        if not resume_path.is_file():
+            raise FileNotFoundError(f"缺少续跑状态：{resume_path}")
+        state = torch.load(resume_path, map_location=device, weights_only=False)
+        if state.get("signature") != signature:
+            raise ValueError("resume.pt 的训练配置或数据与本次命令不一致，拒绝续跑")
+        model.load_state_dict(state["model"])
+        optimizer.load_state_dict(state["optimizer"])
+        best_accuracy = float(state["best_accuracy"])
+        best_loss = float(state["best_loss"])
+        best_epoch = int(state["best_epoch"])
+        best_state = state["best_state"]
+        history_rows = list(state["history"])
+        start_epoch = int(state["epoch"]) + 1
+        train_generator.set_state(state["train_generator"])
+        set_rng_state(state["rng"])
+        write_history(history_path, history_rows)
+        print(f"resume from epoch {state['epoch']} ({len(history_rows)} rows)", flush=True)
+    else:
+        write_history(history_path, [])
+
+    print(
+        f"train={len(train_dataset)} val={len(val_dataset)} epochs={epochs} "
+        f"batch={args.batch_size} device={device} "
+        f"channels_last={args.channels_last} start_epoch={start_epoch}",
+        flush=True,
+    )
+
+    with history_path.open("a", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=HISTORY_FIELDS)
-        writer.writeheader()
-        for epoch in range(1, epochs + 1):
+        for epoch in range(start_epoch, epochs + 1):
             started = time.perf_counter()
             train_loss, train_correct, train_total = run_epoch(
-                model, train_loader, criterion, device, optimizer
+                model,
+                train_loader,
+                criterion,
+                device,
+                optimizer,
+                channels_last=args.channels_last,
             )
-            val_loss, val_correct, val_total = run_epoch(model, val_loader, criterion, device)
+            val_loss, val_correct, val_total = run_epoch(
+                model,
+                val_loader,
+                criterion,
+                device,
+                channels_last=args.channels_last,
+            )
             elapsed = time.perf_counter() - started
             train_accuracy = train_correct / train_total
             val_accuracy = val_correct / val_total
@@ -339,6 +530,7 @@ def main() -> None:
                 "seconds": f"{elapsed:.3f}",
                 "is_best": int(is_best),
             }
+            history_rows.append(row)
             writer.writerow(row)
             handle.flush()
             print(
@@ -347,40 +539,52 @@ def main() -> None:
                 f"val_acc={val_accuracy:.4f} best={is_best} time={elapsed:.1f}s",
                 flush=True,
             )
+            if is_best:
+                write_artifacts(
+                    output_dir,
+                    experiment=experiment,
+                    spec=spec,
+                    model_type=model_type,
+                    best_state=best_state,
+                    best_epoch=best_epoch,
+                    best_accuracy=best_accuracy,
+                    best_loss=best_loss,
+                    config=config,
+                    manifest_sha256=manifest_sha256,
+                )
+            torch.save(
+                {
+                    "signature": signature,
+                    "epoch": epoch,
+                    "model": model.state_dict(),
+                    "optimizer": optimizer.state_dict(),
+                    "best_accuracy": best_accuracy,
+                    "best_loss": best_loss,
+                    "best_epoch": best_epoch,
+                    "best_state": best_state,
+                    "history": history_rows,
+                    "rng": get_rng_state(),
+                    "train_generator": train_generator.get_state(),
+                },
+                resume_path,
+            )
 
     if best_state is None:
         raise RuntimeError("训练结束但没有可保存的最佳权重")
-
-    checkpoint = {
-        "format_version": 1,
-        "version": args.version,
-        "model_name": "TrashNetCNN",
-        "model_config": {"num_classes": len(CLASSES), "base_channels": 32},
-        "state_dict": best_state,
-        "classes": list(CLASSES),
-        "image_size": list(IMAGE_SIZE),
-        "num_channels": NUM_CHANNELS,
-        "mean": list(IMAGE_MEAN),
-        "std": list(IMAGE_STD),
-        "preprocessing_version": "public_v1",
-        "manifest": MANIFEST_RELATIVE,
-        "manifest_sha256": manifest_sha256,
-        "best_epoch": best_epoch,
-        "best_val_accuracy": best_accuracy,
-        "best_val_loss": best_loss,
-        "config": config,
-    }
-    torch.save(checkpoint, output_dir / "model.pt")
-    config["result"] = {
-        "best_epoch": best_epoch,
-        "best_val_accuracy": best_accuracy,
-        "best_val_loss": best_loss,
-        "history": "history.csv",
-        "checkpoint": "model.pt",
-    }
-    (output_dir / "config.json").write_text(
-        json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    write_artifacts(
+        output_dir,
+        experiment=experiment,
+        spec=spec,
+        model_type=model_type,
+        best_state=best_state,
+        best_epoch=best_epoch,
+        best_accuracy=best_accuracy,
+        best_loss=best_loss,
+        config=config,
+        manifest_sha256=manifest_sha256,
     )
+    if resume_path.exists():
+        resume_path.unlink()
     print(
         f"best_epoch={best_epoch} best_val_accuracy={best_accuracy:.6f} output={output_dir}",
         flush=True,

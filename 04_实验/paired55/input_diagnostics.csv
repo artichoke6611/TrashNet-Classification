@@ -1,0 +1,13 @@
+﻿group,input,n,correct_42,correct_43,correct_44,paper_predictions_42,paper_predictions_43,paper_predictions_44,mean_acc
+public_test,original,378,319,319,317,94,96,91,0.8421516754850088
+public_test,gray_edges,378,319,319,317,94,96,91,0.8421516754850088
+public_test,reflected_edges,378,306,319,310,86,89,90,0.8245149911816579
+public_test,gray_frame,378,312,310,303,94,90,89,0.8156966490299823
+用户附件,original,8,3,4,3,6,7,6,0.4166666666666667
+用户附件,gray_edges,8,3,2,3,6,7,6,0.3333333333333333
+用户附件,reflected_edges,8,3,4,4,6,7,7,0.4583333333333333
+用户附件,gray_frame,8,3,2,2,6,5,5,0.2916666666666667
+TACO,original,88,17,14,17,54,46,40,0.18181818181818182
+TACO,gray_edges,88,16,15,18,40,33,30,0.18560606060606058
+TACO,reflected_edges,88,15,14,18,56,47,40,0.178030303030303
+TACO,gray_frame,88,19,15,17,34,29,28,0.19318181818181818

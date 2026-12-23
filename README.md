@@ -1,6 +1,19 @@
 # TrashNet 垃圾分类
 
-用公开图片训练六类垃圾识别模型，再用实拍照片检查识别效果。项目处于数据准备阶段，训练、测试和网页程序尚未实现。
+最终模型 DeepCNNPlus 将三组自建 DeepCNN 的 768 维特征与冻结的 ConvNeXt-Base 的 1,024 维特征拼接，用线性分类器预测六类垃圾。TrashNet 测试集准确率为 92.86%（351/378），混合来源外部评估集为 61.46%（59/96）。外部集用于多轮方案比较，不能作为独立实拍测试结果。
+
+## 最终模型单图预测
+
+在项目根目录使用 Python 3.11，安装 requirements.txt 中的依赖。仓库包含三个续训模型和联合分类器。首次运行前执行第一条命令，将官方 ConvNeXt-Base 权重下载到 PyTorch 缓存。已有该权重时可直接预测。
+
+```powershell
+python -c "from torchvision.models import ConvNeXt_Base_Weights as W; W.IMAGENET1K_V1.get_state_dict(progress=True, check_hash=True)"
+python 03_代码/predict_deep_plus.py 02_数据/dataset-resized/cardboard/cardboard104.jpg
+```
+
+[三模型 55 轮对比](04_实验/paired55/summary.csv)、[背景增强实验](04_实验/background55/summary.csv)和[最终模型结果](04_实验/cnn_extend/summary.csv)分别保存。最终模型对应 joint 行。早期基础模型的 [20 轮记录](04_实验/baseline/history.csv)中最佳验证准确率为 72.49%。
+
+完整复训和外部集核对还需要本地的 02_数据/图片、编号与来源.csv 和 taco_train_only 数据。它们未随仓库发布，单图预测无需这些材料。
 
 ## 获取原始图片
 

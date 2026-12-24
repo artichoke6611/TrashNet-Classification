@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EcoSort · 智能垃圾分类</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"></head>
+<body>
+<header><strong><svg viewBox="0 0 44 44" fill="currentColor"><path d="M20 38C-1 37 0 17 3 12c12 3 19 10 17 21L9 21zM23 29C16 10 34 6 41 3c3 17-4 29-16 29l10-19z"/></svg>EcoSort</strong>
+<button id="help"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3q-1 .5-1 2m0 3v.1"/></svg>使用指南</button>
+<button id="full" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button></header>
+<main>
+<section id="intro"><h1>智能垃圾分类</h1><p>上传一张照片，看看它属于哪一类</p></section>
+<div id="world"><canvas id="island" aria-label="可拖动旋转、滚轮缩放的分类小岛"></canvas><span id="tip"></span><img id="flying" alt=""><div id="laser"></div></div>
+<div id="actions"><button id="upload"><svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 14v4q0 3 3 3h10q3 0 3-3v-4"/></svg><span>上传图片</span></button>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+<p id="status" role="status">或拖拽图片到此处</p>
+<div id="gallery"><small>试试示例</small></div></div>
+<aside hidden><div class="row"><img id="preview" alt="识别图片"><div><small>识别结果</small><h2></h2></div><b id="score"></b></div>
+<h3>六类概率分布</h3><div id="bars"></div><p id="note"></p><button id="again">重新识别</button></aside>
+</main>
+<dialog><button id="close" aria-label="关闭">×</button><h2>使用指南</h2><p>点击示例，或上传一张主体清晰、背景简单的单件物品照片。支持 JPG、PNG、WebP，最大 10 MB、2500 万像素。</p><p>拖动小岛旋转，滚轮缩放，点击植物或悬停垃圾桶探索场景。双击小岛恢复视角。</p><p>图片仅在本机处理。DeepCNNPlus 只在六类中选择，置信度代表模型的预测概率。实际投放请遵循当地分类规定。</p></dialog>
+<script type="module" src="app.js"></script></body></html>

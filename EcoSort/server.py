@@ -1,5 +1,4 @@
 """Local EcoSort demo. Run from any directory with the project's Python environment."""
-import csv
 import io
 import json
 import sys
@@ -10,16 +9,24 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "03_代码"))
-from predict_deep_plus import DeepCNNPlus, torch, CLASSES, Image, ImageOps, OUT
+from predict_deep_plus import DeepCNNPlus, torch, CLASSES, Image, ImageOps
 
 torch.set_num_threads(4)
 model = DeepCNNPlus()
 lock = threading.Lock()
-samples = {}
-with (OUT / "test_predictions.csv").open(encoding="utf-8-sig") as f:
-    for row in csv.DictReader(f):
-        name = row["label"]
-        samples.setdefault("/sample/" + name, ROOT / "02_数据/dataset-resized" / name / row["file"])
+# Hand-picked test examples for the gallery. Predictions always come from /predict.
+sample_files = {
+    "cardboard": "cardboard116.jpg",
+    "glass": "glass249.jpg",
+    "metal": "metal19.jpg",
+    "paper": "paper362.jpg",
+    "plastic": "plastic174.jpg",
+    "trash": "trash130.jpg",
+}
+samples = {
+    "/sample/" + name: ROOT / "02_数据/dataset-resized" / name / filename
+    for name, filename in sample_files.items()
+}
 
 assets = {"/" + p.name: p for p in (HERE / "static").glob("*") if p.is_file()}
 assets["/"] = assets["/index.html"]
